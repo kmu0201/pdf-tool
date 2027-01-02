@@ -153,8 +153,8 @@ def main():
     srcs = re.findall(r'<script[^>]+src="([^"]+)"', index)
     allowed = [s for s in srcs if s.startswith("https://pagead2.googlesyndication.com/") or s.startswith("./")]
     check(srcs == allowed, f"외부 스크립트는 AdSense뿐 ({srcs})")
-    check("./vendor/pdf-lib.min.js?v=24" in srcs and "./core.js?v=24" in srcs and "./app.js?v=24" in srcs, "로컬 pdf-lib·core.js·app.js 로드 (?v=24)")
-    check(srcs.index("./vendor/pdf-lib.min.js?v=24") < srcs.index("./core.js?v=24") < srcs.index("./app.js?v=24"), "스크립트 로드 순서 pdf-lib → core → app")
+    check("./vendor/pdf-lib.min.js?v=25" in srcs and "./core.js?v=25" in srcs and "./app.js?v=25" in srcs, "로컬 pdf-lib·core.js·app.js 로드 (?v=25)")
+    check(srcs.index("./vendor/pdf-lib.min.js?v=25") < srcs.index("./core.js?v=25") < srcs.index("./app.js?v=25"), "스크립트 로드 순서 pdf-lib → core → app")
     check(not re.search(r'<link[^>]+rel="stylesheet"[^>]+href="https?://|href="https?://[^"]+"[^>]*rel="stylesheet"', index), "외부 CSS/CDN 링크 없음")
     check("cdn.jsdelivr.net" not in index and "unpkg.com" not in index and "cdnjs" not in index, "외부 CDN 주소 없음")
     check("integrity=" not in index, "CDN SRI 불필요(로컬 번들)")
@@ -178,7 +178,7 @@ def main():
     isrcs = re.findall(r'<script[^>]+src="([^"]+)"', inv_html)
     iallowed = [s for s in isrcs if s.startswith("https://pagead2.googlesyndication.com/") or s.startswith("./")]
     check(isrcs == iallowed, f"invoice: 외부 스크립트는 AdSense뿐 ({isrcs})")
-    check([s for s in isrcs if s.startswith("./")] == ["./vendor/pdf-lib.min.js?v=24", "./invoice-core.js?v=24", "./invoice.js?v=24", "./pwa.js?v=24"], "invoice: 로컬 스크립트 로드 순서 (pdf-lib → invoice-core → invoice → pwa)")
+    check([s for s in isrcs if s.startswith("./")] == ["./vendor/pdf-lib.min.js?v=25", "./invoice-core.js?v=25", "./invoice.js?v=25", "./pwa.js?v=25"], "invoice: 로컬 스크립트 로드 순서 (pdf-lib → invoice-core → invoice → pwa)")
     check(not re.search(r'<link[^>]+rel="stylesheet"[^>]+href="https?://', inv_html) and "cdn.jsdelivr.net" not in inv_html and "unpkg.com" not in inv_html and "cdnjs" not in inv_html, "invoice: 외부 CSS/CDN 링크 없음")
     check("fonts.googleapis.com" not in inv_html and "fonts.gstatic.com" not in inv_html, "invoice: Google Fonts CDN 미사용")
     check("견적서" in inv_html and "거래명세서" in inv_html and "일반 문서" in inv_html, "invoice: 문서 유형 3종 문구")
@@ -258,7 +258,7 @@ def main():
     ssrcs = re.findall(r'<script[^>]+src="([^"]+)"', stamp_html)
     sallowed = [s for s in ssrcs if s.startswith("https://pagead2.googlesyndication.com/") or s.startswith("./")]
     check(ssrcs == sallowed, f"stamp: 외부 스크립트는 AdSense뿐 ({ssrcs})")
-    check([s for s in ssrcs if s.startswith("./")] == ["./stamp-core.js?v=24", "./stamp.js?v=24", "./pwa.js?v=24"], "stamp: 로컬 스크립트 로드 순서 (stamp-core → stamp → pwa)")
+    check([s for s in ssrcs if s.startswith("./")] == ["./stamp-core.js?v=25", "./stamp.js?v=25", "./pwa.js?v=25"], "stamp: 로컬 스크립트 로드 순서 (stamp-core → stamp → pwa)")
     check(not re.search(r'<link[^>]+rel="stylesheet"[^>]+href="https?://', stamp_html) and "cdn.jsdelivr.net" not in stamp_html and "unpkg.com" not in stamp_html and "cdnjs" not in stamp_html, "stamp: 외부 CSS/CDN 링크 없음")
     check("fonts.googleapis.com" not in stamp_html and "fonts.gstatic.com" not in stamp_html, "stamp: Google Fonts CDN 미사용")
     for phrase in ["원형", "타원형", "사각 직인", "인(印)", "의 인(之印)", "#c81e1e", "#d9381e", "#1d4ed8", "#111827", "빈티지", "512px", "1024px", "투명 PNG", "흰 배경 PNG", "견적서·거래명세서에 바로 쓰기", "stamp-"]:
@@ -334,7 +334,7 @@ def main():
         srcs = re.findall(r'<script[^>]+src="([^"]+)"', page_html)
         allowed = [s for s in srcs if s.startswith("https://pagead2.googlesyndication.com/") or s.startswith("./")]
         check(srcs == allowed, f"{name}: 외부 스크립트는 AdSense뿐 ({srcs})")
-        check(srcs and srcs[-1] == "./pwa.js?v=24", f"{name}: pwa.js?v=24 마지막 로드")
+        check(srcs and srcs[-1] == "./pwa.js?v=25", f"{name}: pwa.js?v=25 마지막 로드")
         check(not re.search(r'<link[^>]+rel="stylesheet"[^>]+href="https?://', page_html) and "cdn.jsdelivr.net" not in page_html and "unpkg.com" not in page_html and "cdnjs" not in page_html, f"{name}: 외부 CSS/CDN 링크 없음")
         check("fonts.googleapis.com" not in page_html and "fonts.gstatic.com" not in page_html, f"{name}: Google Fonts CDN 미사용")
         check(LEAK_EMAIL_PART not in page_html.lower() and "미니게임" not in page_html, f"{name}: 개인 이메일 문자열·미니게임 문구 0건")
@@ -376,7 +376,7 @@ def main():
     scan_core = (ROOT / "scan-core.js").read_text(encoding="utf-8")
     scan_core_code = js_code(scan_core)
     scan_js_code = js_code(scan_js)
-    check([s for s in re.findall(r'<script[^>]+src="([^"]+)"', scan_html) if s.startswith("./")] == ["./vendor/pdf-lib.min.js?v=24", "./scan-core.js?v=24", "./scan-pdf.js?v=24", "./pwa.js?v=24"], "scan: 로컬 스크립트 순서 (pdf-lib → scan-core → scan-pdf → pwa)")
+    check([s for s in re.findall(r'<script[^>]+src="([^"]+)"', scan_html) if s.startswith("./")] == ["./vendor/pdf-lib.min.js?v=25", "./scan-core.js?v=25", "./scan-pdf.js?v=25", "./pwa.js?v=25"], "scan: 로컬 스크립트 순서 (pdf-lib → scan-core → scan-pdf → pwa)")
     for rid in ["scan-dropzone", "scan-pick", "scan-input", "scan-alert", "scan-list", "scan-summary", "scan-empty", "scan-clear",
                 "scan-run", "scan-progress", "scan-result", "scan-result-title", "scan-result-text",
                 "scan-mode-original", "scan-mode-bw", "scan-mode-color", "scan-limit-none", "scan-limit-2", "scan-limit-5", "scan-limit-10", "scan-mode-hint"]:
@@ -409,7 +409,7 @@ def main():
     cl_core = (ROOT / "checklist-core.js").read_text(encoding="utf-8")
     cl_core_code = js_code(cl_core)
     cl_js_code = js_code(cl_js)
-    check([s for s in re.findall(r'<script[^>]+src="([^"]+)"', cl_html) if s.startswith("./")] == ["./vendor/pdf-lib.min.js?v=24", "./checklist-core.js?v=24", "./checklist.js?v=24", "./pwa.js?v=24"], "checklist: 로컬 스크립트 순서 (pdf-lib → checklist-core → checklist → pwa)")
+    check([s for s in re.findall(r'<script[^>]+src="([^"]+)"', cl_html) if s.startswith("./")] == ["./vendor/pdf-lib.min.js?v=25", "./checklist-core.js?v=25", "./checklist.js?v=25", "./pwa.js?v=25"], "checklist: 로컬 스크립트 순서 (pdf-lib → checklist-core → checklist → pwa)")
     for rid in ["checklist-tabs", "checklist-panel-col", "checklist-preview-pages", "checklist-progress-chip", "checklist-pdf", "checklist-reset", "checklist-status"]:
         check(f'id="{rid}"' in cl_html, f"checklist: #{rid} 요소")
     for phrase in ["전세대출", "주택담보대출", "증여세 신고", "퇴사·실업급여", "프리랜서 3.3% 환급", "은행·지점·개인 상황에 따라 추가 서류가 필요할 수 있습니다.", "체크리스트 PDF로 저장", "기준일 2026-12-28", "정부24", "홈택스", "고용24", "국민건강보험", "인터넷등기소"]:
@@ -454,7 +454,7 @@ def main():
     mr_core = (ROOT / "report-core.js").read_text(encoding="utf-8")
     mr_core_code = js_code(mr_core)
     mr_js_code = js_code(mr_js)
-    check([s for s in re.findall(r'<script[^>]+src="([^"]+)"', mr_html) if s.startswith("./")] == ["./vendor/pdf-lib.min.js?v=24", "./report-core.js?v=24", "./move-in-report.js?v=24", "./pwa.js?v=24"], "movein: 로컬 스크립트 순서 (pdf-lib → report-core → move-in-report → pwa)")
+    check([s for s in re.findall(r'<script[^>]+src="([^"]+)"', mr_html) if s.startswith("./")] == ["./vendor/pdf-lib.min.js?v=25", "./report-core.js?v=25", "./move-in-report.js?v=25", "./pwa.js?v=25"], "movein: 로컬 스크립트 순서 (pdf-lib → report-core → move-in-report → pwa)")
     for rid in ["report-address", "report-date", "report-author", "recipient-landlord", "recipient-agent", "recipient-both",
                 "defect-list", "report-empty", "add-defect", "report-alert", "report-pdf", "report-reset", "report-status", "report-preview", "report-summary-chip"]:
         check(f'id="{rid}"' in mr_html, f"movein: #{rid} 요소")
@@ -483,7 +483,7 @@ def main():
     cmp_js = (ROOT / "compress.js").read_text(encoding="utf-8")
     cmp_js_code = js_code(cmp_js)
     check([s for s in re.findall(r'<script[^>]+src="([^"]+)"', cmp_html) if s.startswith("./")] ==
-          ["./vendor/pdf-lib.min.js?v=24", "./compress-core.js?v=24", "./compress.js?v=24", "./pwa.js?v=24"],
+          ["./vendor/pdf-lib.min.js?v=25", "./compress-core.js?v=25", "./compress.js?v=25", "./pwa.js?v=25"],
           "compress: 로컬 스크립트 순서 (pdf-lib → compress-core → compress → pwa, PDF.js 4.x는 compress.js가 동적 import)")
     for rid in ["compress-dropzone", "compress-pick", "compress-input", "compress-alert", "compress-empty", "compress-file",
                 "compress-file-name", "compress-file-meta", "compress-thumb", "compress-clear", "compress-preset-high",
@@ -524,7 +524,7 @@ def main():
     prt_js = (ROOT / "protect.js").read_text(encoding="utf-8")
     prt_js_code = js_code(prt_js)
     check([s for s in re.findall(r'<script[^>]+src="([^"]+)"', prt_html) if s.startswith("./")] ==
-          ["./vendor/qpdf.js?v=24", "./protect-core.js?v=24", "./protect.js?v=24", "./pwa.js?v=24"],
+          ["./vendor/qpdf.js?v=25", "./protect-core.js?v=25", "./protect.js?v=25", "./pwa.js?v=25"],
           "protect: 로컬 스크립트 순서 (qpdf → protect-core → protect → pwa)")
     mcsp = re.search(r'<meta http-equiv="Content-Security-Policy" content="([^"]+)"', prt_html)
     pcsp = mcsp.group(1) if mcsp else ""
@@ -568,7 +568,7 @@ def main():
     pti_js_code = js_code(pti_js)
     pti_core_code = js_code(pti_core)
     check([s for s in re.findall(r'<script[^>]+src="([^"]+)"', pti_html) if s.startswith("./")] ==
-          ["./core.js?v=24", "./pdf-to-image-core.js?v=24", "./pdf-to-image.js?v=24", "./share.js?v=24", "./pwa.js?v=24"],
+          ["./core.js?v=25", "./pdf-to-image-core.js?v=25", "./pdf-to-image.js?v=25", "./share.js?v=25", "./pwa.js?v=25"],
           "pdf-to-image: 로컬 스크립트 순서 (core → pdf-to-image-core → pdf-to-image → pwa, PDF.js 4.x는 동적 import)")
     for rid in ["image-dropzone", "image-pick", "image-input", "image-alert", "image-empty", "image-file",
                 "image-file-name", "image-file-meta", "image-thumb", "image-clear", "image-format-jpg", "image-format-png",
@@ -686,7 +686,7 @@ def main():
     check('property="og:site_name" content="모두닷"' in ps_html, "pdfsize: og:site_name 모두닷")
     check('name="twitter:card"' in ps_html, "pdfsize: twitter:card")
     ps_srcs = re.findall(r'<script[^>]+src="([^"]+)"', ps_html)
-    check([s for s in ps_srcs if s.startswith("./")] == ["./pwa.js?v=24"], "pdfsize: 로컬 스크립트는 pwa.js?v=24만")
+    check([s for s in ps_srcs if s.startswith("./")] == ["./pwa.js?v=25"], "pdfsize: 로컬 스크립트는 pwa.js?v=25만")
     check("pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" in ps_html, "pdfsize: AdSense 스크립트 포함")
     ps_ld = re.findall(r'<script type="application/ld\+json">(.*?)</script>', ps_html, re.S)
     check(len(ps_ld) == 1, "pdfsize: JSON-LD 스크립트 1개")
@@ -884,7 +884,7 @@ def main():
     for slug, tool in [("pack.html", "pack"), ("organize.html", "organize"), ("watermark.html", "watermark"), ("page-number.html", "page-number"), ("pdf-to-image.html", "pdf-to-image")]:
         body = (ROOT / slug).read_text(encoding="utf-8")
         check('data-share-tool="%s"' % tool in body and "</svg> 공유</button>" in body, "%s: 공유 버튼(data-share-tool=%s)" % (slug, tool))
-        check('<script src="./share.js?v=24" defer></script>' in body, "%s: share.js?v=24 로드" % slug)
+        check('<script src="./share.js?v=25" defer></script>' in body, "%s: share.js?v=25 로드" % slug)
     for jname in ["pack.js", "organize.js", "watermark.js", "page-number.js", "pdf-to-image.js"]:
         jtxt = (ROOT / jname).read_text(encoding="utf-8")
         check("data-share-summary" in jtxt and "removeAttribute('data-share-summary')" in jtxt, "%s: 성공 시 집계 요약 설정·실패 시 해제" % jname)
@@ -911,18 +911,18 @@ def main():
     check(not (ROOT / "manifest.json").exists(), "PWA: 개별 manifest.json 없음")
     check(all((ROOT / f).is_file() for f in ["icon-192.png", "icon-512.png", "icon-maskable-192.png", "icon-maskable-512.png", "apple-touch-icon.png"]), "PWA: 아이콘·파비콘 파일 유지")
     sw_js = (ROOT / "sw.js").read_text(encoding="utf-8") if (ROOT / "sw.js").is_file() else ""
-    check("const VERSION = 'v24';" in sw_js, "PWA sw.js: VERSION v24")
+    check("const VERSION = 'v25';" in sw_js, "PWA sw.js: VERSION v25")
     pwa_core = re.findall(r"'\./[^']*'", sw_js.split("const CORE = [")[1].split("];")[0]) if "const CORE = [" in sw_js else []
     check(len(pwa_core) >= 10 and all(c == "'./'" or (ROOT / c.strip("'").lstrip("./").split("?")[0]).exists() for c in pwa_core),
           f"PWA sw.js: 프리캐시 CORE {len(pwa_core)}개 모두 로컬 파일 존재")
     check("'./guide-vat.html'" in pwa_core, "PWA sw.js: 프리캐시 CORE에 guide-vat.html 포함")
     check("'./guide-pdf-size.html'" in pwa_core, "PWA sw.js: 프리캐시 CORE에 guide-pdf-size.html 포함")
-    check("'./share.js?v=24'" in pwa_core, "PWA sw.js: 프리캐시 CORE에 share.js?v=24 포함")
-    check("'./stamp.html'" in pwa_core and "'./stamp-core.js?v=24'" in pwa_core and "'./stamp.js?v=24'" in pwa_core, "PWA sw.js: 프리캐시 CORE에 stamp.html·stamp-core.js?v=24·stamp.js?v=24 포함")
+    check("'./share.js?v=25'" in pwa_core, "PWA sw.js: 프리캐시 CORE에 share.js?v=25 포함")
+    check("'./stamp.html'" in pwa_core and "'./stamp-core.js?v=25'" in pwa_core and "'./stamp.js?v=25'" in pwa_core, "PWA sw.js: 프리캐시 CORE에 stamp.html·stamp-core.js?v=25·stamp.js?v=25 포함")
     for _new in ["'./organize.html'", "'./watermark.html'", "'./page-number.html'", "'./pack.html'",
-                 "'./organize-core.js?v=24'", "'./organize.js?v=24'", "'./watermark-core.js?v=24'", "'./watermark.js?v=24'",
-                 "'./page-number-core.js?v=24'", "'./page-number.js?v=24'", "'./pack-core.js?v=24'", "'./pack.js?v=24'",
-                 "'./scan-pdf.html'", "'./checklist.html'", "'./move-in-report.html'", "'./compress.html'", "'./protect.html'", "'./pdf-to-image.html'", "'./scan-core.js?v=24'", "'./scan-pdf.js?v=24'", "'./checklist-core.js?v=24'", "'./checklist.js?v=24'", "'./report-core.js?v=24'", "'./move-in-report.js?v=24'", "'./compress-core.js?v=24'", "'./compress.js?v=24'", "'./protect-core.js?v=24'", "'./protect.js?v=24'", "'./pdf-to-image-core.js?v=24'", "'./pdf-to-image.js?v=24'", "'./vendor/pdf.min.mjs'", "'./vendor/pdf.worker.min.mjs'", "'./vendor/qpdf.js?v=24'", "'./vendor/qpdf.wasm'"]:
+                 "'./organize-core.js?v=25'", "'./organize.js?v=25'", "'./watermark-core.js?v=25'", "'./watermark.js?v=25'",
+                 "'./page-number-core.js?v=25'", "'./page-number.js?v=25'", "'./pack-core.js?v=25'", "'./pack.js?v=25'",
+                 "'./scan-pdf.html'", "'./checklist.html'", "'./move-in-report.html'", "'./compress.html'", "'./protect.html'", "'./pdf-to-image.html'", "'./scan-core.js?v=25'", "'./scan-pdf.js?v=25'", "'./checklist-core.js?v=25'", "'./checklist.js?v=25'", "'./report-core.js?v=25'", "'./move-in-report.js?v=25'", "'./compress-core.js?v=25'", "'./compress.js?v=25'", "'./protect-core.js?v=25'", "'./protect.js?v=25'", "'./pdf-to-image-core.js?v=25'", "'./pdf-to-image.js?v=25'", "'./vendor/pdf.min.mjs'", "'./vendor/pdf.worker.min.mjs'", "'./vendor/qpdf.js?v=25'", "'./vendor/qpdf.wasm'"]:
         _label = _new.strip("'")
         check(_new in pwa_core, f"PWA sw.js: 프리캐시 CORE에 {_label} 포함")
     check("./manifest.json" not in sw_js and "manifest.json" not in sw_js.split("const CORE = [")[1].split("];")[0],
@@ -940,8 +940,8 @@ def main():
                    or 'pwa-install-bar' in body),
               f"PWA {pname}: 개별 manifest·설치 바 없음")
         check('<link rel="apple-touch-icon" href="./apple-touch-icon.png">' in body
-              and '<script src="./pwa.js?v=24" defer></script>' in body,
-              f"PWA {pname}: apple 아이콘·pwa.js?v=24 연결 유지")
+              and '<script src="./pwa.js?v=25" defer></script>' in body,
+              f"PWA {pname}: apple 아이콘·pwa.js?v=25 연결 유지")
         check('class="pwa-install-btn" href="https://modudot.com/install"' in body and 'pwaInstallTip' not in body and 'pwaInstallBtn' not in body,
               f"PWA {pname}: 헤더 [↓ 설치] https://modudot.com/install 고정 링크")
 
@@ -1064,7 +1064,7 @@ def main():
     check("fetch(" not in js_code(org_core) and "document." not in js_code(org_core) and "window." not in js_code(org_core), "organize-core.js: 순수 함수(DOM·네트워크 없음)")
     check("copyPages" in org_js and "modudot-organized-" in org_core, "organize.js: pdf-lib copyPages로 순서대로 복사 · 파일명")
     check([x for x in re.findall(r'<script[^>]+src="([^"]+)"', org_html_t) if x.startswith("./")] ==
-          ["./vendor/pdf-lib.min.js?v=24", "./organize-core.js?v=24", "./organize.js?v=24", "./share.js?v=24", "./pwa.js?v=24"], "organize: 로컬 스크립트 순서")
+          ["./vendor/pdf-lib.min.js?v=25", "./organize-core.js?v=25", "./organize.js?v=25", "./share.js?v=25", "./pwa.js?v=25"], "organize: 로컬 스크립트 순서")
     # watermark
     wm_html_t = (ROOT / "watermark.html").read_text(encoding="utf-8")
     wm_core = (ROOT / "watermark-core.js").read_text(encoding="utf-8")
@@ -1082,7 +1082,7 @@ def main():
     check("fetch(" not in js_code(wm_core) and "document." not in js_code(wm_core) and "window." not in js_code(wm_core), "watermark-core.js: 순수 함수(DOM·네트워크 없음)")
     check("embedPng" in wm_js and "drawImage" in wm_js and "opacity" in wm_js and "rotate" in wm_js, "watermark.js: Canvas PNG → pdf-lib embedPng · drawImage(투명도·회전)")
     check([x for x in re.findall(r'<script[^>]+src="([^"]+)"', wm_html_t) if x.startswith("./")] ==
-          ["./vendor/pdf-lib.min.js?v=24", "./watermark-core.js?v=24", "./watermark.js?v=24", "./share.js?v=24", "./pwa.js?v=24"], "watermark: 로컬 스크립트 순서")
+          ["./vendor/pdf-lib.min.js?v=25", "./watermark-core.js?v=25", "./watermark.js?v=25", "./share.js?v=25", "./pwa.js?v=25"], "watermark: 로컬 스크립트 순서")
     # page-number
     pn_html_t = (ROOT / "page-number.html").read_text(encoding="utf-8")
     pn_core = (ROOT / "page-number-core.js").read_text(encoding="utf-8")
@@ -1098,7 +1098,7 @@ def main():
     check("fetch(" not in pn_js and "localStorage" not in pn_js and "sessionStorage" not in pn_js, "page-number.js: 네트워크·저장소 미사용")
     check("fetch(" not in js_code(pn_core) and "document." not in js_code(pn_core) and "window." not in js_code(pn_core), "page-number-core.js: 순수 함수(DOM·네트워크 없음)")
     check([x for x in re.findall(r'<script[^>]+src="([^"]+)"', pn_html_t) if x.startswith("./")] ==
-          ["./vendor/pdf-lib.min.js?v=24", "./page-number-core.js?v=24", "./page-number.js?v=24", "./share.js?v=24", "./pwa.js?v=24"], "page-number: 로컬 스크립트 순서")
+          ["./vendor/pdf-lib.min.js?v=25", "./page-number-core.js?v=25", "./page-number.js?v=25", "./share.js?v=25", "./pwa.js?v=25"], "page-number: 로컬 스크립트 순서")
     # pack
     pk_html_t = (ROOT / "pack.html").read_text(encoding="utf-8")
     pk_core = (ROOT / "pack-core.js").read_text(encoding="utf-8")
@@ -1113,7 +1113,7 @@ def main():
     check("fetch(" not in pk_js and "XMLHttpRequest" not in pk_js and "localStorage" not in pk_js and "sessionStorage" not in pk_js, "pack.js: 네트워크·저장소 미사용")
     check("fetch(" not in js_code(pk_core) and "document." not in js_code(pk_core) and "window." not in js_code(pk_core), "pack-core.js: 순수 함수(DOM·네트워크 없음)")
     check([x for x in re.findall(r'<script[^>]+src="([^"]+)"', pk_html_t) if x.startswith("./")] ==
-          ["./vendor/pdf-lib.min.js?v=24", "./pack-core.js?v=24", "./pack.js?v=24", "./share.js?v=24", "./pwa.js?v=24"], "pack: 로컬 스크립트 순서")
+          ["./vendor/pdf-lib.min.js?v=25", "./pack-core.js?v=25", "./pack.js?v=25", "./share.js?v=25", "./pwa.js?v=25"], "pack: 로컬 스크립트 순서")
     check("modudot-organized-" in org_core and "modudot-watermark-" in wm_core and "modudot-page-numbers-" in pn_core, "새 도구 파일명 접두어")
     check("제출서류" in pk_core and "제한 없음" in pk_core and "2MB 이하" in pk_core and "5MB 이하" in pk_core and "10MB 이하" in pk_core, "pack-core.js: 용량 제한 4종 · 기본 파일명")
     check("min-height" not in (ROOT / "organize.html").read_text(encoding="utf-8"), "organize.html: 인라인 스타일 없음")
