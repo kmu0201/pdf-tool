@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>부가세 계산법 — 부가세 별도·포함 역산 공식과 견적서·거래명세서 흔한 실수 | 모두닷 PDF 생성·편집기</title>
+<meta name="description" content="부가세 별도(×1.1)와 포함(÷1.1 역산) 계산 공식과 예시, 면세 사업자·품목 처리, 원 단위 반올림 주의점, 한글 금액(일금 ○○ 원정) 표기 이유, 그리고 PDF 생성·편집기의 문서 도구로 견적서·거래명세서를 깔끔하게 만드는 방법을 정리했습니다.">
+<meta name="keywords" content="부가세 계산법, 부가세 별도, 부가세 포함, 부가세 역산, 견적서 부가세, 거래명세서 부가세, 면세 사업자, 원 단위 반올림, 한글 금액, 일금 원정, 견적서 PDF, 거래명세서 PDF">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://pdftool.modudot.com/guide-vat.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="부가세 계산법 — 부가세 별도·포함 역산 공식과 견적서·거래명세서 흔한 실수 | 모두닷 PDF 생성·편집기">
+<meta property="og:description" content="부가세 별도(×1.1)와 포함(÷1.1 역산) 계산 공식과 예시, 면세 사업자·품목 처리, 원 단위 반올림 주의점, 한글 금액(일금 ○○ 원정) 표기 이유, 그리고 PDF 생성·편집기의 문서 도구로 견적서·거래명세서를 깔끔하게 만드는 방법을 정리했습니다.">
+<meta property="og:url" content="https://pdftool.modudot.com/guide-vat.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-30">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="부가세 계산법 — 부가세 별도·포함 역산 공식과 견적서·거래명세서 흔한 실수 | 모두닷 PDF 생성·편집기">
+<meta name="twitter:description" content="부가세 별도(×1.1)와 포함(÷1.1 역산) 계산 공식과 예시, 면세 사업자·품목 처리, 원 단위 반올림 주의점, 한글 금액(일금 ○○ 원정) 표기 이유, 그리고 PDF 생성·편집기의 문서 도구로 견적서·거래명세서를 깔끔하게 만드는 방법을 정리했습니다.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=24">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://pdftool.modudot.com/guide-vat.html#article",
+      "headline": "부가세 계산법 — 부가세 별도·포함 역산 공식과 견적서·거래명세서 흔한 실수",
+      "description": "부가세 별도(×1.1)와 포함(÷1.1 역산) 계산법, 면세 사업자·품목 처리, 원 단위 반올림 주의, 한글 금액(일금 ○○ 원정) 표기 이유, 모두닷 PDF 생성·편집기로 견적서·거래명세서 PDF를 만드는 절차를 정리한 가이드.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@type": "Organization",
+        "name": "모두닷 PDF 생성·편집기",
+        "url": "https://pdftool.modudot.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "모두닷 PDF 생성·편집기",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pdftool.modudot.com/favicon.svg"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://pdftool.modudot.com/guide-vat.html"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "모두닷 PDF 생성·편집기",
+        "url": "https://pdftool.modudot.com/"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "부가세 별도·포함 계산과 견적서·거래명세서 작성"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "모두닷 PDF 생성·편집기",
+          "item": "https://pdftool.modudot.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "가이드",
+          "item": "https://pdftool.modudot.com/#guide"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "부가세 별도·포함 계산법",
+          "item": "https://pdftool.modudot.com/guide-vat.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "부가세 별도 금액에 1.1을 곱하면 합계가 맞나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 적은 금액이 공급가액이라면 부가세는 공급가액의 10%(원 단위 반올림)이고, 합계는 공급가액 × 1.1입니다. 예를 들어 공급가액 333,330원이면 부가세 33,333원, 합계 366,663원입니다. 다만 단가·수량을 먼저 곱해 품목 금액을 만든 뒤 그 합계에 부가세를 붙이는 순서를 지켜야 반올림이 어긋나지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "부가세 포함 금액에서 공급가액과 부가세를 어떻게 나누나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "총액을 1.1로 나눠 공급가액을 구하고(원 단위 반올림), 부가세는 총액에서 공급가액을 뺀 값으로 계산합니다. 110,000원이면 공급가액 100,000원, 부가세 10,000원이고, 100,000원이면 공급가액 90,909원, 부가세 9,091원입니다. 총액에 0.9를 곱하는 방식은 1원 단위에서 실제와 어긋나므로 쓰지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "면세 사업자인데 견적서 부가세 칸은 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "부가세 방식을 면세(0%)로 고르면 부가세가 0원으로 표시되고 공급가액과 합계가 같아집니다. 면세 거래는 세금계산서 대신 계산서를 발급하고 매입세액 공제를 받지 못하며, 수출 등 영세율 거래(0% 과세 거래)와는 구분해야 합니다. 면세 범위와 발급 의무는 사업 형태에 따라 달라질 수 있어 최종 발행 전에 세무 담당자에게 확인하는 것이 안전합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "한글 금액(일금 ○○ 원정)은 왜 숫자와 함께 적나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "숫자만 적으면 한 자리만 바꾸는 위·변조에 취약하고, 두 표기가 다를 때 어느 쪽을 기준으로 할지 다툼이 생길 수 있어서입니다. 어음법 제6조처럼 문자로 적은 금액과 숫자로 적은 금액이 다르면 문자로 적은 금액을 따르는 규정이 있고, 실무에서도 계약서·정산서에 한글 금액을 병기하는 관행이 있습니다. 이 도구는 합계에 맞춰 일금 ○○ 원정 표기를 자동으로 계산합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/" aria-current="page">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-pdf-size.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">PDF 정리·합치기</a>
+            <a href="./organize.html">PDF 페이지 정리 (삭제·순서)</a>
+            <a href="./watermark.html">PDF 워터마크 넣기</a>
+            <a href="./page-number.html">PDF 페이지 번호 넣기</a>
+            <a href="./pack.html">관공서·은행 제출 서류 패키징</a>
+            <a href="./invoice.html">문서·견적서 PDF 생성</a>
+            <a href="./stamp.html">전자도장·직인 생성</a>
+            <a href="./scan-pdf.html">관공서·은행 제출용 스캔 PDF</a>
+            <a href="./checklist.html">대출·전세·증여·퇴사 서류 체크리스트</a>
+            <a href="./move-in-report.html">이사·전세 입주 하자 기록지 PDF</a>
+            <a href="./compress.html">PDF 압축</a>
+            <a href="./pdf-to-image.html">PDF → JPG·PNG 변환</a>
+            <a href="./protect.html">PDF 비밀번호 걸기·풀기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-pdf-size.html">PDF 용량 맞추기 가이드</a>
+            <a href="./guide-vat.html">부가세 별도·포함 계산법</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<section class="page-head">
+  <div class="wrap">
+    <span class="crumb">모두닷 PDF 생성·편집기 › 가이드</span>
+    <h1>견적서·거래명세서 부가세 별도·포함 계산법과 흔한 실수</h1>
+    <p>부가세 별도(×1.1)와 포함(÷1.1 역산)의 차이, 면세 사업자·품목 처리, 원 단위 반올림에서 생기는 1원 차이, 한글 금액(일금 ○○ 원정)을 적는 이유와 이 도구로 견적서·거래명세서 PDF를 만드는 순서를 정리했습니다.</p>
+  </div>
+</section>
+
+<main id="main">
+  <!-- Google AdSense Slot: guide-vat 상단 — 승인 전 빈 컨테이너(:empty 로 완전히 숨김) -->
+  <div class="wrap"><div class="ad-slot" data-ad-slot="guide-vat-top" aria-hidden="true"></div></div>
+
+  <div class="wrap">
+    <article class="prose">
+      <div class="meta"><span>운영 모두닷</span><span>기준일 2026-12-27</span><span>최신 수정 2026-12-27</span><span>읽는 시간 약 7분</span></div>
+
+      <p class="note">기준일: 2026-12-27. 이 글은 부가가치세 별도·포함 금액을 계산하고 견적서·거래명세서를 작성할 때 참고하기 위한 안내이며, 실제 세무 처리·신고는 <a href="https://www.nts.go.kr/" target="_blank" rel="noopener noreferrer">국세청</a> 홈페이지와 세무사 등 전문가의 확인이 필요합니다.</p>
+
+      <p><a class="btn primary" href="./invoice.html#tool">견적서·거래명세서 만들러 가기 →</a></p>
+
+      <h2>부가세 10%, 별도와 포함은 곱하기와 나누기의 차이</h2>
+      <p>부가가치세는 일반 과세 사업자가 재화나 용역을 공급할 때 공급가액의 10%를 붙이는 세금입니다. 견적서·거래명세서를 쓸 때 가장 먼저 정할 것은 <strong>지금 적는 금액이 부가세를 뺀 공급가액인지, 부가세까지 포함한 총액인지</strong>입니다. 이 기준이 헷갈리면 같은 숫자로 두 배의 오차가 납니다.</p>
+      <ul>
+        <li><strong>별도(10% 가산)</strong>: 적은 금액이 공급가액입니다. 부가세 = 공급가액 × 10%(원 단위 반올림), 합계 = 공급가액 + 부가세, 즉 <code>공급가액 × 1.1</code>.</li>
+        <li><strong>포함(역산)</strong>: 적은 금액이 부가세 포함 총액입니다. 공급가액 = 총액 ÷ 1.1(원 단위 반올림), 부가세 = 총액 − 공급가액.</li>
+        <li><strong>면세(0%)</strong>: 부가세는 0원이고 공급가액과 합계가 같습니다.</li>
+      </ul>
+      <p class="note">포함 금액에서 부가세만 계산할 때 <code>총액 × 10 ÷ 110</code>을 쓰기도 하는데, 원 단위 반올림 위치에 따라 공급가액과 부가세의 합이 1원 어긋날 수 있습니다. 이 도구는 공급가액을 먼저 반올림하고 부가세를 ‘총액 − 공급가액’으로 계산해, 공급가액 + 부가세가 입력한 총액과 정확히 맞도록 합니다.</p>
+
+      <h2>예시 표로 보는 별도·포함·면세</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>부가세 별도(10% 가산) — 입력 금액이 공급가액</caption>
+          <thead><tr><th>입력 금액(공급가액)</th><th>부가세(10%, 반올림)</th><th>합계</th></tr></thead>
+          <tbody>
+            <tr><td>100,000원</td><td>10,000원</td><td>110,000원</td></tr>
+            <tr><td>333,330원</td><td>33,333원</td><td>366,663원</td></tr>
+            <tr><td>123,456원</td><td>12,346원</td><td>135,802원</td></tr>
+            <tr><td>99원</td><td>10원</td><td>109원</td></tr>
+            <tr><td>505,000원</td><td>50,500원</td><td>555,500원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>부가세 포함(역산) — 입력 금액이 부가세 포함 총액</caption>
+          <thead><tr><th>입력 금액(총액)</th><th>공급가액(÷1.1, 반올림)</th><th>부가세(총액 − 공급가액)</th></tr></thead>
+          <tbody>
+            <tr><td>110,000원</td><td>100,000원</td><td>10,000원</td></tr>
+            <tr><td>100,000원</td><td>90,909원</td><td>9,091원</td></tr>
+            <tr><td>12,345원</td><td>11,223원</td><td>1,122원</td></tr>
+            <tr><td>333,333원</td><td>303,030원</td><td>30,303원</td></tr>
+            <tr><td>55,000원</td><td>50,000원</td><td>5,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>표에서 보듯 ‘포함 100,000원’의 실제 공급가액은 90,909원이고 부가세는 9,091원입니다. 100,000원에서 10%를 떼어 90,000원으로 계산하거나(×0.9), 100,000원에 다시 1.1을 곱하면(이중 계산) 실제와 다른 금액이 됩니다. 이 두 가지가 현장에서 가장 많이 나오는 실수입니다.</p>
+
+      <!-- Google AdSense Slot: guide-vat 본문 중간 — 승인 전 빈 컨테이너(:empty 로 완전히 숨김) -->
+      <div class="ad-slot" data-ad-slot="guide-vat-mid" aria-hidden="true"></div>
+
+      <h2>면세 사업자·면세 품목은 어떻게 처리하나</h2>
+      <p>부가가치세법상 기초생활필수품(일부 가공식품), 의료·보건 용역, 교육 관련 용역, 금융·보험, 주택 임대 같은 품목은 <strong>부가세가 면제(면세)</strong>됩니다. 면세 사업자는 세금계산서 대신 <strong>계산서</strong>를 발급하고, 거래에 들어간 매입세액은 공제받지 못합니다.</p>
+      <p>같은 0%라도 <strong>영세율(수출 등)</strong>은 다릅니다. 영세율은 세율이 0%일 뿐 과세 거래이므로 세금계산서를 발급하고 매입세액을 공제받을 수 있습니다. ‘부가세 0원’이라고 해서 둘을 같은 칸에 적으면 안 됩니다.</p>
+      <ul>
+        <li>면세 거래만 있다면 문서의 부가세 방식을 <strong>면세(0%)</strong>로 골라 부가세가 0원, 공급가액과 합계가 같게 나오도록 합니다.</li>
+        <li>한 문서에 과세 품목과 면세 품목이 섞여 있다면, 이 도구는 문서 전체에 별도·포함·면세 중 하나만 적용된다는 점을 기억하세요. 과세 품목만 적은 과세 문서와 면세 품목만 적은 계산서를 나누어 발행하는 편이 신고와 대사 모두 깔끔합니다.</li>
+        <li><strong>간이과세자</strong>는 업종별 부가가치율을 적용해 세액이 달라지므로, 일반 과세율 10%를 그대로 붙이면 실제 세액과 차이가 납니다.</li>
+        <li>계산서·세금계산서 발급 의무와 면세 범위는 업종과 시점에 따라 달라질 수 있으니, 최종 발행 전에는 국세청 안내나 세무 담당자에게 확인하는 것이 안전합니다.</li>
+      </ul>
+
+      <h2>원 단위 반올림에서 1원 차이가 나는 이유</h2>
+      <p>부가세는 원 단위로 끊어 쓰는 것이 보통입니다. 이 도구는 품목별 금액(수량 × 단가)을 원 단위로 반올림하고, 그 합계에 대해 한 번 부가세를 계산합니다. 만약 품목마다 부가세를 따로 반올림해 더하면 합계에서 계산한 값과 1원씩 어긋날 수 있습니다.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>품목별 반올림 vs 합계 기준 반올림 — 단가 12,345원 × 2개</caption>
+          <thead><tr><th>계산 방식</th><th>공급가액</th><th>부가세</th><th>차이</th></tr></thead>
+          <tbody>
+            <tr><td>품목마다 반올림: 12,345 × 10% = 1,235원 → 1,235 × 2</td><td>24,690원</td><td>2,470원</td><td rowspan="2">1원</td></tr>
+            <tr><td>합계에 한 번 반올림: 24,690 × 10% = 2,469원</td><td>24,690원</td><td>2,469원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>품목이 많고 단가가 1원 단위까지 내려가면 차이가 수십 원까지 벌어질 수 있습니다. 거래처가 ‘합계의 10%를 반올림’을 기준으로 삼는지, ‘품목별 반올림의 합’을 기준으로 삼는지에 따라 맞춰야 하니, 발행 전에 정산 기준을 한 번 확인하는 것이 좋습니다. 이 도구는 <strong>합계 기준(원 단위 반올림, 사사오입)</strong>으로 계산합니다.</p>
+      <p>또 부가세 포함 금액에서는 반올림한 공급가액과 ‘총액 − 공급가액’으로 구한 부가세를 함께 보여 주므로, 공급가액 + 부가세가 입력한 총액과 항상 일치합니다.</p>
+
+      <h2>‘일금 ○○ 원정’ 한글 금액을 함께 적는 이유</h2>
+      <p>견적서·거래명세서·계약서에 숫자와 함께 한글 금액을 병기하는 것은 <strong>위·변조를 어렵게 만들고 해석 기준을 남기기 위해서</strong>입니다. 숫자는 한 자리만 고쳐도 금액이 크게 달라지지만, 한글 표기는 같은 변조를 하려면 글자 자체를 다시 써야 하고, 두 표기가 서로 다를 때 어느 쪽을 기준으로 할지도 정해 둘 수 있습니다.</p>
+      <p>어음법 제6조는 환어음 금액을 문자와 숫자로 적었는데 차이가 나면 <strong>문자로 적은 금액</strong>을 어음금액으로 하도록 정하고 있고, 수표법 제9조에도 같은 취지의 규정이 있습니다. 실무에서도 계약서·정산서·세금계산서에 한글 금액을 병기하는 관행이 남아 있습니다.</p>
+      <p>이 도구는 합계를 바꾸면 ‘일금 일십일만 원정’(110,000원), ‘일금 일백일십만 원정’(1,100,000원)처럼 한글 금액을 자동으로 다시 계산해 문서에 넣어 줍니다. 숫자만 적는 것보다 훨씬 단단한 문서가 됩니다.</p>
+
+      <h2>PDF 생성·편집기로 견적서·거래명세서·일반 문서를 만드는 순서</h2>
+      <ol>
+        <li>pdftool.modudot.com 위쪽 전환 탭에서 <strong>문서·견적서 PDF 생성</strong>을 고르거나, 이 글 위의 버튼으로 바로 이동합니다.</li>
+        <li><strong>문서 유형</strong>에서 견적서·거래명세서·일반 문서 중 하나를 고릅니다. 견적서에는 유효기간·결제조건이, 거래명세서에는 납기일이 표시되고, 일반 문서는 자유 양식 A4가 됩니다.</li>
+        <li>문서번호(자동 생성 버튼 사용 가능), 작성일, 안내 문구를 채웁니다.</li>
+        <li><strong>공급자·공급받는 자</strong> 정보를 입력합니다. 사업자등록번호는 123-45-67890, 전화번호는 010-1234-5678처럼 하이픈이 자동으로 붙습니다.</li>
+        <li><strong>품목</strong>은 ‘＋ 품목 추가’로 늘리고 ▲·▼로 순서를 바꿉니다. 수량과 단가를 넣으면 금액과 합계가 바로 계산됩니다.</li>
+        <li>부가세(VAT) 계산에서 <strong>별도(10% 가산) · 포함(역산) · 면세(0%)</strong> 중 하나를 고릅니다. 공급가액·부가세·총합계와 한글 금액이 입력 즉시 갱신됩니다.</li>
+        <li>오른쪽 <strong>A4 미리보기</strong>로 줄바꿈과 페이지 넘김을 확인합니다. 도장·서명 이미지는 PNG·JPG로 올려 크기를 조절할 수 있습니다.</li>
+        <li>저장은 세 가지입니다. <strong>PDF 다운로드</strong>(2배 해상도로 그려 A4 PDF로 저장), <strong>인쇄 / PDF 저장</strong>(브라우저 인쇄 창에서 벡터 텍스트 PDF), <strong>PNG 저장</strong>(첫 페이지를 이미지로).</li>
+      </ol>
+      <p>입력한 회사 정보와 품목, 도장 이미지는 서버로 전송되지 않고 브라우저 안에서만 처리됩니다. ‘이 브라우저에 공급자 정보 임시 저장’을 직접 체크하거나 저장 버튼을 누른 경우에만 공급자 정보가 그 브라우저에 남고, ‘저장 정보 삭제’로 언제든 지울 수 있습니다.</p>
+
+      <h2>실무에서 자주 나오는 실수 5가지</h2>
+      <ul>
+        <li><strong>포함 금액에 ×1.1을 다시 곱하기</strong> — 부가세가 두 번 붙은 금액이 됩니다.</li>
+        <li><strong>포함 금액에서 ×0.9로 공급가액 구하기</strong> — 110,000원이면 99,000원이 되지만 실제 공급가액은 100,000원입니다. 반드시 ÷1.1로 계산하세요.</li>
+        <li><strong>단가에 부가세가 포함인지 표시하지 않기</strong> — 견적서에 ‘VAT 별도/포함’을 빼먹으면 거래처와 분쟁의 원인이 됩니다.</li>
+        <li><strong>면세 품목에 10% 붙이기, 영세율과 면세 혼동</strong> — 면세는 부가세 0원, 영세율은 0% 과세 거래로 구분이 다릅니다.</li>
+        <li><strong>품목별 반올림과 합계 반올림 섞기</strong> — 기준을 하나로 정하고 거래처와 맞춰 두세요.</li>
+      </ul>
+
+      <div class="callout">
+        <h3>부가세 계산과 한글 금액은 도구가 자동으로</h3>
+        <p>품목 수량·단가만 넣으면 공급가액·부가세·총합계와 ‘일금 ○○ 원정’ 한글 금액이 바로 나오고, 도장을 넣어 A4 PDF로 저장할 수 있습니다. 입력한 내용은 서버로 전송되지 않습니다.</p>
+        <p style="margin-top:12px"><a class="btn primary" href="./invoice.html#tool">견적서·거래명세서 만들러 가기 →</a> <a class="btn ghost" href="./index.html#guide">PDF 도구 가이드 보기</a></p>
+      </div>
+
+      <h2 id="faq">자주 묻는 질문</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>부가세 별도 금액에 1.1을 곱하면 합계가 맞나요?</summary>
+          <div class="faq-a"><p>네. 적은 금액이 공급가액이라면 부가세는 공급가액의 10%(원 단위 반올림)이고, 합계는 공급가액 × 1.1입니다. 예를 들어 공급가액 333,330원이면 부가세 33,333원, 합계 366,663원입니다. 다만 단가·수량을 먼저 곱해 품목 금액을 만든 뒤 그 합계에 부가세를 붙이는 순서를 지켜야 반올림이 어긋나지 않습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>부가세 포함 금액에서 공급가액과 부가세를 어떻게 나누나요?</summary>
+          <div class="faq-a"><p>총액을 1.1로 나눠 공급가액을 구하고(원 단위 반올림), 부가세는 총액에서 공급가액을 뺀 값으로 계산합니다. 110,000원이면 공급가액 100,000원, 부가세 10,000원이고, 100,000원이면 공급가액 90,909원, 부가세 9,091원입니다. 총액에 0.9를 곱하는 방식은 1원 단위에서 실제와 어긋나므로 쓰지 않습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>면세 사업자인데 견적서 부가세 칸은 어떻게 하나요?</summary>
+          <div class="faq-a"><p>부가세 방식을 면세(0%)로 고르면 부가세가 0원으로 표시되고 공급가액과 합계가 같아집니다. 면세 거래는 세금계산서 대신 계산서를 발급하고 매입세액 공제를 받지 못하며, 수출 등 영세율 거래(0% 과세 거래)와는 구분해야 합니다. 면세 범위와 발급 의무는 사업 형태에 따라 달라질 수 있어 최종 발행 전에 세무 담당자에게 확인하는 것이 안전합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>한글 금액(일금 ○○ 원정)은 왜 숫자와 함께 적나요?</summary>
+          <div class="faq-a"><p>숫자만 적으면 한 자리만 바꾸는 위·변조에 취약하고, 두 표기가 다를 때 어느 쪽을 기준으로 할지 다툼이 생길 수 있어서입니다. 어음법 제6조처럼 문자로 적은 금액과 숫자로 적은 금액이 다르면 문자로 적은 금액을 따르는 규정이 있고, 실무에서도 계약서·정산서에 한글 금액을 병기하는 관행이 있습니다. 이 도구는 합계에 맞춰 일금 ○○ 원정 표기를 자동으로 계산합니다.</p></div>
+        </details>
+      </div>
+
+      <h2>함께 보면 좋은 페이지</h2>
+      <ul>
+        <li><a href="./invoice.html#guide">문서·견적서 PDF 생성 사용 가이드 — 견적서·거래명세서·일반 문서</a></li>
+        <li><a href="./index.html#guide">PDF 도구 사용 가이드 — 합치기·나누기·회전·이미지→PDF</a></li>
+        <li><a href="https://sheettool.modudot.com/">엑셀·CSV 변환기 — 부가세 계산표를 CSV·XLSX로</a></li>
+      </ul>
+      <p><a href="./index.html">도구로 돌아가기</a> · <a href="./index.html#guide">사용 가이드</a> · <a href="./privacy.html">개인정보 처리방침</a> · <a href="./terms.html">이용약관</a> · <a href="mailto:contact@modudot.com">contact@modudot.com</a> · <a href="https://modudot.com/">모두닷 홈</a></p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+    <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2027 모두닷. 모든 도구는 무료로 제공됩니다.</span>
+    <span>모든 PDF·이미지 처리는 이용자의 브라우저 안에서만 이뤄집니다.</span>
+  </div>
+</footer>
+<script src="./pwa.js?v=24" defer></script>
+</body>
+</html>

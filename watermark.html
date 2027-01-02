@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>PDF 워터마크 넣기 — 한글 문구·투명도·회전·반복 (기기 내부 처리) | 모두닷 PDF 생성·편집기</title>
+<meta name="description" content="한글·영문 워터마크를 PDF 모든 페이지에 넣습니다. 투명도 5~100%, 회전 -45°·0°·45°·90°, 가운데·전체 반복·좌상단·우하단, 100% 기기 내부 처리.">
+<meta name="keywords" content="PDF 워터마크, PDF 워터마크 넣기, 한글 워터마크 PDF, 대외비 워터마크, PDF 도장 워터마크, PDF 반복 워터마크, 무료 PDF 워터마크, 기기 내부 처리 PDF">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="naver-site-verification" content="ac850269eec2ff9704ecb7c690f4e6bdeedd9e49" />
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://pdftool.modudot.com/watermark.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="PDF 워터마크 넣기 — 한글 문구·투명도·회전·반복 (기기 내부 처리) | 모두닷 PDF 생성·편집기">
+<meta property="og:description" content="PDF에 “대외비” 같은 한글·영문 워터마크를 투명도·회전·위치·크기·색상을 골라 모든 페이지에 얹습니다. 미리보기로 먼저 확인하고 100% 기기 안에서 처리합니다.">
+<meta property="og:url" content="https://pdftool.modudot.com/watermark.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PDF 워터마크 넣기 — 한글 문구·투명도·회전·반복 (기기 내부 처리) | 모두닷 PDF 생성·편집기">
+<meta name="twitter:description" content="PDF에 “대외비” 같은 한글·영문 워터마크를 투명도·회전·위치·크기·색상을 골라 모든 페이지에 얹습니다. 미리보기로 먼저 확인하고 100% 기기 안에서 처리합니다.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=24">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://pdftool.modudot.com/watermark.html#app",
+      "name": "PDF 워터마크 넣기 — 한글 문구·투명도·회전·반복",
+      "url": "https://pdftool.modudot.com/watermark.html",
+      "description": "한글·영문 워터마크를 PDF 모든 페이지에 넣습니다. 투명도 5~100%, 회전 -45°·0°·45°·90°, 가운데·전체 반복·좌상단·우하단, 100% 기기 내부 처리.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "browserRequirements": "JavaScript, HTML Canvas, Web Workers",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "한글·영문 워터마크 문구 1~40자 — 기기 글꼴로 그린 그림을 페이지에 얹어 깨짐 없음",
+        "투명도 5~100% 슬라이더, 회전 -45°·0°·45°·90°, 글자 크기 작게·보통·크게",
+        "위치 가운데·전체 반복(타일)·좌상단·우하단, 색상 진회색·빨강·파랑·검정",
+        "첫 페이지 미리보기 캔버스와 설정 요약, 최대 200페이지·100MB, 100% 기기 내부 처리"
+      ],
+      "isPartOf": {
+        "@id": "https://pdftool.modudot.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pdftool.modudot.com/watermark.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "모두닷",
+          "item": "https://modudot.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PDF 생성·편집기",
+          "item": "https://pdftool.modudot.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PDF 워터마크 넣기",
+          "item": "https://pdftool.modudot.com/watermark.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pdftool.modudot.com/#website",
+      "url": "https://pdftool.modudot.com/",
+      "name": "모두닷 PDF 생성·편집기",
+      "inLanguage": "ko-KR",
+      "publisher": {
+        "@id": "https://modudot.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pdftool.modudot.com/watermark.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "한글 워터마크도 넣을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 대외비, 초안, 열람용 같은 한글 문구와 COPY, CONFIDENTIAL 같은 영문 문구를 모두 넣을 수 있습니다. 문구를 기기의 한글 글꼴로 그림처럼 그려 PDF 페이지 위에 얹기 때문에 PDF에 한글 글꼴이 없어도 깨지지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "워터마크가 모든 페이지에 들어가나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 고른 PDF의 모든 페이지에 같은 문구·위치·회전·투명도로 들어갑니다. 페이지마다 크기에 맞춰 비율이 자동으로 조절되며, 가운데·전체 반복(타일)·좌상단·우하단 중에서 위치를 고를 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "투명도와 회전은 어떻게 정하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "투명도 슬라이더를 5~100% 사이에서 조절합니다. 인쇄나 열람에 방해가 적으면서 원본임을 알리려면 15~30%가 알맞고, 복사·캡처를 확실히 막으려면 전체 반복(타일)에 35~60% 정도를 권합니다. 회전은 -45°·0°·45°·90° 중에서 고릅니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "워터마크를 넣은 PDF는 글자를 검색하거나 복사할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "워터마크 자체는 그림으로 얹기 때문에 검색·복사되지 않지만, PDF에 원래 있던 본문 글자는 그대로 남아 있어 검색과 복사가 됩니다. IP 보호가 목적이라면 이 도구의 워터마크와 함께 PDF → JPG·PNG 변환으로 페이지를 이미지로 바꿔 배포하는 방법을 함께 쓰세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "워터마크 문구는 몇 자까지 넣을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "띄어쓰기를 포함해 40자까지 넣을 수 있습니다. 긴 문구는 페이지 폭을 넘지 않도록 글자 크기가 자동으로 줄어들며, 위치와 글자 크기 설정에 따라 더 작아질 수 있습니다. 미리보기에서 실제 놓일 모습을 먼저 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "원본 PDF는 그대로 남나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 원본 파일은 바뀌지 않고 워터마크를 얹은 새 PDF가 modudot-watermark-날짜-시각.pdf 이름으로 저장됩니다. PDF와 문구는 서버로 전송되지 않고 브라우저 안에서만 처리됩니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/" aria-current="page">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-pdf-size.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">PDF 정리·합치기</a>
+            <a href="./organize.html">PDF 페이지 정리 (삭제·순서)</a>
+            <a href="./watermark.html">PDF 워터마크 넣기</a>
+            <a href="./page-number.html">PDF 페이지 번호 넣기</a>
+            <a href="./pack.html">관공서·은행 제출 서류 패키징</a>
+            <a href="./invoice.html">문서·견적서 PDF 생성</a>
+            <a href="./stamp.html">전자도장·직인 생성</a>
+            <a href="./scan-pdf.html">관공서·은행 제출용 스캔 PDF</a>
+            <a href="./checklist.html">대출·전세·증여·퇴사 서류 체크리스트</a>
+            <a href="./move-in-report.html">이사·전세 입주 하자 기록지 PDF</a>
+            <a href="./compress.html">PDF 압축</a>
+            <a href="./pdf-to-image.html">PDF → JPG·PNG 변환</a>
+            <a href="./protect.html">PDF 비밀번호 걸기·풀기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-pdf-size.html">PDF 용량 맞추기 가이드</a>
+            <a href="./guide-vat.html">부가세 별도·포함 계산법</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">모두닷 PDF 생성·편집기 · PDF 워터마크 넣기</span>
+    <div class="trust-badge" role="note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 100% 기기 내부 처리 — PDF가 서버로 전송되지 않습니다</div>
+    <h1>PDF 워터마크,<br class="br-wide"> 한글 문구를 모든 페이지에 투명하게</h1>
+    <p class="lead">“대외비”, “초안”, “COPY” 같은 문구를 투명도·회전·위치를 골라 모든 페이지에 넣습니다. 한글도 기기 글꼴로 또렷하게 그려지고, 미리보기로 먼저 확인할 수 있습니다.</p>
+  </div>
+</section>
+<main id="main">
+  <div class="wrap page-switch-wrap">
+    <nav class="page-switch" aria-label="PDF 도구 모드 전환">
+    <a class="page-switch-tab" href="./index.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 4.5h3.2v1.3a1.5 1.5 0 1 0 3 0V4.5h2.8v3.2h-1.3a1.5 1.5 0 1 0 0 3h1.3v3.3h-3.2v-1.4a1.5 1.5 0 1 0-3 0v1.4H9.5a1.5 1.5 0 0 1-1.5-1.5v-2.9h1.4a1.5 1.5 0 1 0 0-3H8V6a1.5 1.5 0 0 1 1.5-1.5z"/></svg></span>
+        <span class="ps-text"><strong>PDF 정리·합치기</strong><small>합치기 · 나누기 · 회전 · 이미지→PDF</small></span>
+      </a>
+    <a class="page-switch-tab" href="./organize.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="10" height="13" rx="2"/><path d="M17 7.5v9a2 2 0 0 1-2 2H8"/><path d="M7 8.5h4M7 11.5h4"/></svg></span>
+        <span class="ps-text"><strong>PDF 페이지 정리</strong><small>삭제 · 순서 재배열 · 썸네일</small></span>
+      </a>
+    <a class="page-switch-tab" href="./watermark.html" aria-current="page">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c3 4 5.5 6.4 5.5 9.7a5.5 5.5 0 0 1-11 0C6.5 9.9 9 7.5 12 3.5z"/><path d="M9.5 13.5h5"/></svg></span>
+        <span class="ps-text"><strong>PDF 워터마크</strong><small>한글 문구 · 투명도 · 회전 · 반복</small></span>
+      </a>
+    <a class="page-switch-tab" href="./page-number.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 16h7"/><path d="M10.5 9.5h3M12 8v4"/></svg></span>
+        <span class="ps-text"><strong>PDF 페이지 번호</strong><small>하단 중앙·우측 · 시작 번호 · 형식</small></span>
+      </a>
+    <a class="page-switch-tab" href="./pack.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5 12 4l8.5 4.5v7L12 20l-8.5-4.5z"/><path d="M3.5 8.5 12 13l8.5-4.5M12 13v7"/></svg></span>
+        <span class="ps-text"><strong>제출 서류 원스톱 패키징</strong><small>PDF·사진 순서 정렬 · 용량 맞춤 · 파일명</small></span>
+      </a>
+    <a class="page-switch-tab" href="./invoice.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3.5H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5z"/><path d="M14 3.5v5h5"/><path d="M8.5 12.8h7M8.5 16.3h4.5"/></svg></span>
+        <span class="ps-text"><strong>문서·견적서 PDF 생성</strong><small>견적서 · 거래명세서 · 일반 문서</small></span>
+      </a>
+    <a class="page-switch-tab" href="./stamp.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4"/></svg></span>
+        <span class="ps-text"><strong>전자도장·직인 생성</strong><small>원형 · 타원형 · 사각 직인 · 투명 PNG</small></span>
+      </a>
+    <a class="page-switch-tab" href="./scan-pdf.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h3l1.4-2h7.2l1.4 2h3v10.5H4z"/><circle cx="12" cy="13.5" r="3.2"/></svg></span>
+        <span class="ps-text"><strong>관공서·은행 제출용 스캔 PDF</strong><small>사진 여러 장 → A4 PDF · 용량 제한</small></span>
+      </a>
+    <a class="page-switch-tab" href="./checklist.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.2 2.6 2.6 5-5.2"/></svg></span>
+        <span class="ps-text"><strong>대출·전세·증여·퇴사 서류 체크리스트</strong><small>발급처 링크 · 진행 저장 · PDF 저장</small></span>
+      </a>
+    <a class="page-switch-tab" href="./move-in-report.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9"/><path d="M10 20v-5h4v5"/></svg></span>
+        <span class="ps-text"><strong>이사·전세 입주 하자 기록지 PDF</strong><small>하자 사진 · 설명 → A4 한글 PDF</small></span>
+      </a>
+    <a class="page-switch-tab" href="./compress.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M7 8l3.6 3.6 2.6-2.6L18 14"/><path d="M18 10v4h-4"/></svg></span>
+        <span class="ps-text"><strong>PDF 압축</strong><small>용량 줄이기 · 화질 3단계</small></span>
+      </a>
+    <a class="page-switch-tab" href="./pdf-to-image.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m4.5 17 4.5-4.5 3.5 3.5 2.5-2.5 4.5 4.5"/></svg></span>
+        <span class="ps-text"><strong>PDF → JPG·PNG 변환</strong><small>페이지별 이미지 · 개별/ZIP 다운로드</small></span>
+      </a>
+    <a class="page-switch-tab" href="./protect.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 5 6v5.5c0 4.2 3 7.2 7 8.9 4-1.7 7-4.7 7-8.9V6z"/><rect x="9.5" y="11" width="5" height="4.2" rx="1"/><path d="M10.5 11V9.8a1.5 1.5 0 0 1 3 0V11"/></svg></span>
+        <span class="ps-text"><strong>PDF 비밀번호 걸기·풀기</strong><small>AES-256 잠금 · 비밀번호로 풀기</small></span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Google AdSense Slot: watermark 상단 (도구 위) — 승인 전 빈 컨테이너(:empty 로 완전히 숨김) -->
+  <div class="wrap"><div class="ad-slot" data-ad-slot="watermark-top" aria-hidden="true"></div></div>
+
+  <section class="section tool-section" id="tool" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="tool-title">PDF 워터마크 넣기 — 한글·영문 문구</h2>
+          <p>넣을 문구와 투명도·회전·위치를 정하고 PDF의 모든 페이지에 워터마크를 얹습니다. 모든 처리는 이 기기 안에서만.</p>
+        </div>
+        <span class="local-chip">서버 전송 없음 · 기기 내부 처리</span>
+      </div>
+      <div class="wm-workspace">
+        <div class="wm-upload">
+          <div id="wm-dropzone" class="dropzone" tabindex="0" role="button" aria-label="워터마크를 넣을 PDF 추가 — 클릭하거나 파일을 끌어다 놓으세요">
+            <div class="dropzone-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c3 4 5.5 6.4 5.5 9.7a5.5 5.5 0 0 1-11 0C6.5 9.9 9 7.5 12 3.5z"/><path d="M9.5 13.5h5"/></svg></div>
+            <strong>워터마크를 넣을 PDF를 여기로 끌어다 놓거나 클릭해서 선택하세요</strong>
+            <span>PDF 한 개 · 최대 100MB · 최대 200페이지</span>
+            <button type="button" class="btn primary" id="wm-pick">PDF 선택</button>
+            <span class="dropzone-note">PDF와 문구는 기기 밖으로 나가지 않습니다.</span>
+            <input type="file" id="wm-input" accept=".pdf,application/pdf" hidden>
+          </div>
+          <div id="wm-alert" class="alert" role="alert" hidden></div>
+        </div>
+
+        <section class="panel form-panel wm-settings" aria-labelledby="wm-settings-title">
+          <h2 id="wm-settings-title">워터마크 문구 · 스타일</h2>
+          <div class="wm-grid">
+            <div class="field-group wm-wide">
+              <label class="field-label" for="wm-text">워터마크 문구 (한글·영문 1~40자)</label>
+              <div class="wm-input-row">
+                <input type="text" id="wm-text" maxlength="40" autocomplete="off" placeholder="예: 대외비 · COPY · 초안" aria-describedby="wm-text-hint">
+              </div>
+              <p class="field-hint" id="wm-text-hint"></p>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="wm-opacity">투명도 <output id="wm-opacity-value" for="wm-opacity">25%</output></label>
+              <input type="range" id="wm-opacity" class="quality-range" min="5" max="100" step="5" value="25" aria-describedby="wm-opacity-hint">
+              <div class="quality-scale" aria-hidden="true"><span>5% · 흐리게</span><span>100% · 진하게</span></div>
+              <p class="field-hint" id="wm-opacity-hint">낮추면 문서가 잘 보이고, 높이면 워터마크가 진해집니다.</p>
+            </div>
+            <div class="field-group">
+              <span class="field-label" id="wm-size-label">글자 크기</span>
+              <div class="choice-grid" role="radiogroup" aria-labelledby="wm-size-label">
+                <label class="choice">
+                  <input type="radio" name="wm-size" id="wm-size-small" value="small">
+                  <span class="choice-text"><strong>작게</strong><small>여백·각주 느낌</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-size" id="wm-size-medium" value="medium" checked>
+                  <span class="choice-text"><strong>보통</strong><small>문서 가운데 무난한 크기</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-size" id="wm-size-large" value="large">
+                  <span class="choice-text"><strong>크게</strong><small>표지·포스터처럼 강하게</small></span>
+                </label>
+              </div>
+            </div>
+            <div class="field-group">
+              <span class="field-label" id="wm-position-label">위치</span>
+              <div class="choice-grid" role="radiogroup" aria-labelledby="wm-position-label">
+                <label class="choice">
+                  <input type="radio" name="wm-position" id="wm-position-center" value="center" checked>
+                  <span class="choice-text"><strong>가운데</strong><small>한가운데에 큼직하게 한 번</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-position" id="wm-position-tile" value="tile">
+                  <span class="choice-text"><strong>전체 반복 (타일)</strong><small>페이지 전체에 일정한 간격으로 반복</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-position" id="wm-position-top-left" value="top-left">
+                  <span class="choice-text"><strong>좌상단</strong><small>왼쪽 위에 작게</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-position" id="wm-position-bottom-right" value="bottom-right">
+                  <span class="choice-text"><strong>우하단</strong><small>오른쪽 아래에 작게</small></span>
+                </label>
+              </div>
+            </div>
+            <div class="field-group">
+              <span class="field-label" id="wm-rotation-label">회전</span>
+              <div class="choice-grid" role="radiogroup" aria-labelledby="wm-rotation-label">
+                <label class="choice">
+                  <input type="radio" name="wm-rotation" id="wm-rotation-m45" value="-45">
+                  <span class="choice-text"><strong>-45°</strong><small>왼쪽 아래로 기울임</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-rotation" id="wm-rotation-0" value="0">
+                  <span class="choice-text"><strong>0°</strong><small>가로로 반듯하게</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-rotation" id="wm-rotation-45" value="45" checked>
+                  <span class="choice-text"><strong>45° 대각선</strong><small>왼쪽 아래에서 오른쪽 위로</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-rotation" id="wm-rotation-90" value="90">
+                  <span class="choice-text"><strong>90° 세로</strong><small>세로 방향</small></span>
+                </label>
+              </div>
+            </div>
+            <div class="field-group wm-wide">
+              <span class="field-label" id="wm-color-label">색상</span>
+              <div class="choice-grid" role="radiogroup" aria-labelledby="wm-color-label">
+                <label class="choice">
+                  <input type="radio" name="wm-color" id="wm-color-gray" value="gray" checked>
+                  <span class="choice-text"><strong>진회색</strong><small>#374151 · 문서에 무난</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-color" id="wm-color-red" value="red">
+                  <span class="choice-text"><strong>빨강</strong><small>#c81e1e · 대외비 강조</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-color" id="wm-color-blue" value="blue">
+                  <span class="choice-text"><strong>파랑</strong><small>#1d4ed8 · 초안·검토용</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="wm-color" id="wm-color-black" value="black">
+                  <span class="choice-text"><strong>검정</strong><small>#111827 · 흑백 인쇄용</small></span>
+                </label>
+              </div>
+            </div>
+            <p class="field-hint wm-wide" id="wm-options-summary" role="status" aria-live="polite"></p>
+          </div>
+          <div class="wm-action">
+            <button type="button" class="btn primary" id="wm-run" disabled><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m13 6.5 5.5 5.5L13 17.5"/></svg> PDF에 워터마크 넣기</button>
+            <p id="wm-progress" class="progress" role="status" aria-live="polite" hidden></p>
+          </div>
+          <div id="wm-result" class="scan-result" role="status" aria-live="polite" hidden>
+            <strong id="wm-result-title"></strong>
+            <p id="wm-result-text"></p>
+          </div>
+          <div class="share-row">
+            <button type="button" class="btn ghost tiny share-btn" data-share-tool="watermark" hidden><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="m8.2 10.8 7.6-4.1M8.2 13.2l7.6 4.1"/></svg> 공유</button>
+          </div>
+          <details class="note-details">
+            <summary>사용 전 꼭 알아 두세요 · 워터마크·개인정보 안내</summary>
+            <p class="stamp-legal" role="note">원본 PDF는 바뀌지 않고 워터마크를 얹은 새 PDF(modudot-watermark-날짜-시각.pdf)가 저장됩니다. 워터마크는 기기 글꼴로 그린 그림이라 PDF에 글꼴을 따로 넣지 않으며, 원본 본문 글자는 그대로 남습니다. 비밀번호가 걸린 PDF는 먼저 PDF 비밀번호 풀기에서 잠금을 해제해 주세요.</p>
+            <p class="local-note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> PDF와 문구는 서버로 전송되지 않고 이 브라우저 안에서만 처리됩니다.</p>
+          </details>
+        </section>
+
+        <section class="panel form-panel wm-preview-panel" aria-labelledby="wm-preview-title">
+          <div class="results-head">
+            <div>
+              <h2 id="wm-preview-title">워터마크 미리보기</h2>
+              <p class="summary-text">문구·위치·회전·투명도를 바꾸면 첫 페이지에 놓일 모습을 바로 보여 줍니다.</p>
+            </div>
+          </div>
+          <div class="wm-preview-stage">
+            <canvas id="wm-preview" class="wm-preview-canvas" width="600" height="849" aria-label="워터마크 미리보기"></canvas>
+          </div>
+          <p class="field-hint" id="wm-preview-note"></p>
+          <div id="wm-file-empty">
+            <p class="summary-text">아직 고른 PDF가 없습니다. 위 영역에 PDF를 끌어다 놓거나 <strong>PDF 선택</strong>을 눌러 주세요.</p>
+          </div>
+          <p class="summary-text" id="wm-file-meta" hidden></p>
+          <ul class="wm-info-list">
+            <li><strong>글자</strong><span>한글·영문 모두 기기 글꼴로 그려 PDF에 그림으로 얹습니다.</span></li>
+            <li><strong>적용 범위</strong><span>고른 PDF의 모든 페이지에 같은 설정으로 들어갑니다.</span></li>
+            <li><strong>원본 보존</strong><span>원본 파일은 바뀌지 않고 새 PDF가 저장됩니다.</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google AdSense Slot: watermark 하단 (도구 아래 · 본문 전) — 승인 전 빈 컨테이너(:empty 로 완전히 숨김) -->
+  <div class="wrap"><div class="ad-slot" data-ad-slot="watermark-bottom" aria-hidden="true"></div></div>
+
+  <section class="section content-section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">사용 가이드</h2>
+        <p>문구 입력부터 위치·회전·투명도 조절과 저장까지 네 단계</p>
+      </div>
+      <p class="guide-intro">계약서·제안서·견적서를 외부에 보내기 전에 <strong>“대외비”, “초안”, “열람용”</strong> 같은 문구를 모든 페이지에 투명하게 얹어 배포 범위와 원본임을 표시하는 도구입니다. 한글·영문 문구를 기기 글꼴로 그림처럼 그려 페이지 위에 얹기 때문에 PDF에 해당 글꼴이 없어도 깨지지 않고, 미리보기로 놓일 모습을 먼저 확인할 수 있습니다.</p>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">1</span>PDF 고르기 — 첫 페이지 미리보기</h3>
+          <p>워터마크를 넣을 PDF 한 개를 끌어다 놓거나 <strong>PDF 선택</strong>으로 고릅니다. 100MB 이하, 최대 200페이지까지 처리합니다. 파일을 고르면 첫 페이지가 오른쪽 미리보기 캔버스에 나타나고, 그 위에 워터마크가 놓일 위치와 크기가 바로 보입니다.</p>
+        </article>
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">2</span>문구와 투명도 정하기</h3>
+          <p>문구는 한글·영문 1~40자까지 넣을 수 있습니다. 예를 들어 대외비 문서에는 <strong>대외비</strong>를 20~30% 투명도로, 검토용 초안에는 <strong>초안</strong>을 파랑으로, 사본 배포에는 <strong>COPY</strong>를 전체 반복으로 넣습니다. 투명도는 5~100% 슬라이더로 조절하며 숫자를 바꾸면 미리보기가 바로 갱신됩니다.</p>
+        </article>
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">3</span>위치·회전·크기·색상 고르기</h3>
+          <p>위치는 <strong>가운데</strong>, <strong>전체 반복(타일)</strong>, <strong>좌상단</strong>, <strong>우하단</strong> 중에서 고릅니다. 복사·캡처를 막으려면 전체 반복(3열×4행)에 45° 대각선이 효과적입니다. 회전은 -45°·0°·45°·90°, 글자 크기는 작게·보통·크게, 색상은 진회색·빨강·파랑·검정 중에서 선택합니다.</p>
+        </article>
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">4</span>PDF에 넣고 저장하기</h3>
+          <p><strong>PDF에 워터마크 넣기</strong>를 누르면 모든 페이지에 같은 설정으로 워터마크를 얹고 <strong>modudot-watermark-날짜-시각.pdf</strong>로 저장합니다. 결과 상자에는 페이지 수, 문구, 위치·회전·투명도, 결과 용량, 워터마크가 들어간 곳의 수가 표시됩니다. 원본 파일은 그대로 남습니다.</p>
+        </article>
+      </div>
+      <div class="callout">
+        <h3>알아 두세요 — 워터마크와 원본 보호</h3>
+        <p>워터마크는 PDF 위에 그림으로 얹히므로 워터마크 자체는 검색·복사되지 않지만, 원본 본문 글자는 그대로 남습니다. 본문까지 이미지로 바꿔 복사를 막아야 한다면 <a href="./pdf-to-image.html">PDF → JPG·PNG 변환</a>을 함께 쓰고, 용량을 줄여야 한다면 <a href="./compress.html">PDF 압축</a>을 이어서 사용하세요. 페이지 순서를 먼저 정리하려면 <a href="./organize.html">PDF 페이지 정리</a>로 이동하세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p>워터마크를 넣기 전에 자주 묻는 질문 6가지</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>한글 워터마크도 넣을 수 있나요?</summary>
+          <div class="faq-a"><p>네. 대외비, 초안, 열람용 같은 한글 문구와 COPY, CONFIDENTIAL 같은 영문 문구를 모두 넣을 수 있습니다. 문구를 기기의 한글 글꼴로 그림처럼 그려 PDF 페이지 위에 얹기 때문에 PDF에 한글 글꼴이 없어도 깨지지 않습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>워터마크가 모든 페이지에 들어가나요?</summary>
+          <div class="faq-a"><p>네. 고른 PDF의 모든 페이지에 같은 문구·위치·회전·투명도로 들어갑니다. 페이지마다 크기에 맞춰 비율이 자동으로 조절되며, 가운데·전체 반복(타일)·좌상단·우하단 중에서 위치를 고를 수 있습니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>투명도와 회전은 어떻게 정하나요?</summary>
+          <div class="faq-a"><p>투명도 슬라이더를 5~100% 사이에서 조절합니다. 인쇄나 열람에 방해가 적으면서 원본임을 알리려면 15~30%가 알맞고, 복사·캡처를 확실히 막으려면 전체 반복(타일)에 35~60% 정도를 권합니다. 회전은 -45°·0°·45°·90° 중에서 고릅니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>워터마크를 넣은 PDF는 글자를 검색하거나 복사할 수 있나요?</summary>
+          <div class="faq-a"><p>워터마크 자체는 그림으로 얹기 때문에 검색·복사되지 않지만, PDF에 원래 있던 본문 글자는 그대로 남아 있어 검색과 복사가 됩니다. IP 보호가 목적이라면 이 도구의 워터마크와 함께 PDF → JPG·PNG 변환으로 페이지를 이미지로 바꿔 배포하는 방법을 함께 쓰세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>워터마크 문구는 몇 자까지 넣을 수 있나요?</summary>
+          <div class="faq-a"><p>띄어쓰기를 포함해 40자까지 넣을 수 있습니다. 긴 문구는 페이지 폭을 넘지 않도록 글자 크기가 자동으로 줄어들며, 위치와 글자 크기 설정에 따라 더 작아질 수 있습니다. 미리보기에서 실제 놓일 모습을 먼저 확인하세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>원본 PDF는 그대로 남나요?</summary>
+          <div class="faq-a"><p>네. 원본 파일은 바뀌지 않고 워터마크를 얹은 새 PDF가 modudot-watermark-날짜-시각.pdf 이름으로 저장됩니다. PDF와 문구는 서버로 전송되지 않고 브라우저 안에서만 처리됩니다.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="related" aria-labelledby="related-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="related-title">함께 쓰면 좋은 도구</h2>
+        <p>워터마크를 넣은 뒤 페이지 정리·압축·이미지 변환까지 이어서 처리하세요.</p>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="./organize.html">
+          <strong>PDF 페이지 정리 — 삭제·순서 재배열</strong>
+          <span class="rc-desc">워터마크를 넣기 전에 빈 페이지를 빼고 필요한 페이지만 남기세요.</span>
+          <span class="rc-go">페이지 정리하기 →</span>
+        </a>
+        <a class="related-card" href="./page-number.html">
+          <strong>PDF 페이지 번호 넣기 — 하단 중앙·우측</strong>
+          <span class="rc-desc">워터마크와 함께 페이지 번호를 넣어 문서 순서를 확인하기 쉽게 만듭니다.</span>
+          <span class="rc-go">페이지 번호 넣기 →</span>
+        </a>
+        <a class="related-card" href="./pack.html">
+          <strong>제출 서류 원스톱 패키징 — 용량 맞춤·파일명</strong>
+          <span class="rc-desc">워터마크를 넣은 PDF와 사진을 한 번에 묶어 제출용 PDF 하나로 만듭니다.</span>
+          <span class="rc-go">제출용 PDF 만들기 →</span>
+        </a>
+        <a class="related-card" href="./compress.html">
+          <strong>PDF 압축 — 용량 줄이기(화질 3단계)</strong>
+          <span class="rc-desc">워터마크를 넣은 PDF의 용량이 클 때 화질 3단계로 줄입니다.</span>
+          <span class="rc-go">PDF 압축하기 →</span>
+        </a>
+        <a class="related-card" href="./pdf-to-image.html">
+          <strong>PDF → JPG·PNG 변환 — 페이지별 이미지 저장</strong>
+          <span class="rc-desc">본문까지 이미지로 바꿔 복사·편집을 막고 싶을 때 사용합니다.</span>
+          <span class="rc-go">이미지로 변환하기 →</span>
+        </a>
+        <a class="related-card" href="./protect.html">
+          <strong>PDF 비밀번호 걸기·풀기</strong>
+          <span class="rc-desc">워터마크를 넣은 PDF에 AES-256 열기 비밀번호를 걸 수 있습니다.</span>
+          <span class="rc-go">비밀번호 걸기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+    <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>기준일 2027-01-02 · © 2027 모두닷. 모든 도구는 무료로 제공됩니다. · 문의 contact@modudot.com</span>
+    <span>모든 PDF·이미지 처리는 이용자의 브라우저 안에서만 이뤄집니다.</span>
+  </div>
+</footer>
+
+<script src="./vendor/pdf-lib.min.js?v=24" defer></script>
+<script src="./watermark-core.js?v=24" defer></script>
+<script src="./watermark.js?v=24" defer></script>
+<script src="./share.js?v=24" defer></script>
+<script src="./pwa.js?v=24" defer></script>
+</body>
+</html>

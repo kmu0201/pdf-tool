@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com https://static.cloudflareinsights.com https://fundingchoicesmessages.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.google.com https://*.google.co.kr https://*.doubleclick.net https://*.googleadservices.com https://*.adtrafficquality.google https://*.gstatic.com; frame-src https://*.googlesyndication.com https://*.doubleclick.net https://*.google.com https://*.adtrafficquality.google https://*.googleadservices.com https://*.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>관공서·은행 제출용 스캔 PDF 만들기 — 사진 여러 장을 A4 PDF로 (용량 자동 맞춤) | 모두닷 PDF 생성·편집기</title>
+<meta name="description" content="스마트폰으로 찍은 서류 사진 여러 장을 흑백 스캔풍·선명한 컬러로 보정하고, 2·5·10MB 제출 용량에 맞춰 하나의 A4 PDF로 합쳐 바로 내려받습니다. EXIF 회전 보정, 사진은 서버로 전송되지 않습니다.">
+<meta name="keywords" content="스캔 PDF 만들기, 서류 스캔 PDF, 관공서 제출 PDF, 은행 제출 서류 PDF, 사진 PDF 변환, 여러 사진 PDF 합치기, 흑백 스캔 보정, PDF 용량 줄이기 2MB, A4 스캔 PDF, 스마트폰 스캔">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b2545">
+<meta name="author" content="모두닷">
+<link rel="canonical" href="https://pdftool.modudot.com/scan-pdf.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모두닷">
+<meta property="og:title" content="관공서·은행 제출용 스캔 PDF 만들기 — 사진 여러 장을 A4 PDF로 (용량 자동 맞춤) | 모두닷 PDF 생성·편집기">
+<meta property="og:description" content="서류 사진을 흑백 스캔풍·선명한 컬러로 보정하고 2·5·10MB 제출 용량에 맞춰 A4 PDF로 합칩니다. 100% 기기 내부 처리.">
+<meta property="og:url" content="https://pdftool.modudot.com/scan-pdf.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="관공서·은행 제출용 스캔 PDF 만들기 — 사진 여러 장을 A4 PDF로 (용량 자동 맞춤) | 모두닷 PDF 생성·편집기">
+<meta name="twitter:description" content="서류 사진을 흑백 스캔풍·선명한 컬러로 보정하고 2·5·10MB 제출 용량에 맞춰 A4 PDF로 합칩니다. 100% 기기 내부 처리.">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css?v=24">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3354868182171200" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://pdftool.modudot.com/scan-pdf.html#app",
+      "name": "관공서·은행 제출용 스캔 PDF",
+      "url": "https://pdftool.modudot.com/scan-pdf.html",
+      "description": "스마트폰으로 찍은 서류 사진 여러 장을 보정하고 제출 용량 제한에 맞춰 하나의 A4 PDF로 합치는 무료 도구",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any (웹 브라우저)",
+      "inLanguage": "ko-KR",
+      "browserRequirements": "JavaScript, HTML Canvas",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "featureList": [
+        "서류 사진 여러 장(JPG·PNG·WebP) 추가 — EXIF 방향 자동 보정, 최대 50장",
+        "순서 드래그·위아래 이동 · 90° 회전 · 삭제",
+        "보정 모드 3종 — 원본 / 흑백 스캔풍(대비·밝기 보정) / 선명한 컬러",
+        "제출 용량 제한 — 제한 없음 / 2MB 이하 / 5MB 이하 / 10MB 이하, 초과 시 JPEG 품질·해상도 자동 하향",
+        "하나의 A4 PDF로 합쳐 즉시 다운로드, 용량 판정 문구 표시(예: 1.74MB / 제한 2MB 통과)"
+      ],
+      "isPartOf": {
+        "@id": "https://pdftool.modudot.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://pdftool.modudot.com/scan-pdf.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "모두닷",
+          "item": "https://modudot.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "PDF 생성·편집기",
+          "item": "https://pdftool.modudot.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "관공서·은행 제출용 스캔 PDF",
+          "item": "https://pdftool.modudot.com/scan-pdf.html"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pdftool.modudot.com/#website",
+      "url": "https://pdftool.modudot.com/",
+      "name": "모두닷 PDF 생성·편집기",
+      "inLanguage": "ko-KR",
+      "publisher": {
+        "@id": "https://modudot.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pdftool.modudot.com/scan-pdf.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "스캔할 서류 사진이 서버로 전송되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 사진 읽기·EXIF 방향 보정·흑백 스캔풍 보정·용량 줄이기·PDF 합치기의 모든 과정이 이용자의 브라우저 안에서만 실행됩니다. PDF 라이브러리(pdf-lib)도 이 사이트 저장소에 함께 들어 있어 외부 서버로 사진이나 문서를 보내지 않습니다. 페이지에 표시되는 광고(Google AdSense)만 별도의 외부 스크립트를 사용합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "흑백 스캔풍 보정은 어떻게 동작하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사진의 밝기 분포에서 가장 어두운 쪽 2%와 가장 밝은 쪽 98% 지점을 기준으로 대비를 늘이고, 밝은 종이 배경은 더 하얗게, 글자는 더 진하게 만듭니다. 그림자나 누레진 종이 때문에 회색으로 보이던 배경이 하얗게 정리되어 복사기로 스캔한 문서처럼 보입니다. 색이 중요한 도장·직인·신분증은 '선명한 컬러'를, 가공하지 않은 사진 그대로가 필요하면 '원본'을 고르세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "제출 용량 제한(2MB 이하)은 어떻게 맞추나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "제한을 고르면 먼저 2200px·품질 0.88로 사진을 변환해 PDF 용량이 제한 이하인지 확인하고, 넘으면 품질을 낮추고 해상도를 1800px, 1500px, 1200px, 1000px, 800px, 640px 순서로 줄여 가며 다시 시도합니다. 제한 안에 들어오면 결과 상자에 '1.74MB / 제한 2MB 통과'처럼 실제 용량과 판정을 표시하고, 가장 작은 설정으로도 넘으면 초과 사유와 현재 용량을 알려 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "사진이 옆으로 누워 있을 때는 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "휴대폰 사진에 들어 있는 EXIF 방향 정보는 자동으로 읽어 바로 세우고, 목록에 'EXIF 방향 보정' 배지로 표시합니다. EXIF 정보가 없거나 방향이 잘못 저장된 사진은 목록의 '↻ 90° 회전' 버튼으로 원하는 방향이 될 때까지 돌린 뒤 PDF로 만들면 됩니다. 회전은 목록의 썸네일에도 바로 반영됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "스캔 PDF가 2MB·5MB·10MB 제한을 넘으면 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "‘제출 용량 제한’에서 2MB·5MB·10MB 이하를 고르면 먼저 2200px·품질 0.88로 변환해 용량을 재고, 넘으면 품질을 낮추고 해상도를 1800 → 1500 → 1200 → 1000 → 800 → 640px 순서로 줄여 가며 다시 시도합니다. 다 만들면 ‘1.74MB / 제한 2MB 통과’처럼 실제 용량과 판정을 보여 주고, 가장 작은 설정으로도 넘으면 몇 MB 초과인지와 다음 방법을 안내합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="https://modudot.com/" aria-label="모두닷 홈">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <span class="brand-text">모두닷</span>
+    </a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="pwa-install-btn" href="https://modudot.com/install" aria-label="앱 설치"><svg class="pwa-install-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg><span class="pwa-install-text">설치</span></a>
+      <details class="nav-tools">
+        <summary aria-controls="modudot-menu-life">전체 도구 <span class="nav-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-menu nav-menu-tools" id="modudot-menu-life">
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-life">
+            <span class="modudot-menu-title" id="modudot-cat-life">💰 생활·금융</span>
+            <a href="https://calculator.modudot.com/">생활·금융 계산기</a>
+            <a href="https://doccheck.modudot.com/">계약·서류 점검</a>
+            <a href="https://exchange.modudot.com/">오늘 환율</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-doc">
+            <span class="modudot-menu-title" id="modudot-cat-doc">📁 문서·이미지</span>
+            <a href="https://imagetool.modudot.com/">이미지 편집기</a>
+            <a href="https://pdftool.modudot.com/" aria-current="page">PDF 생성·편집기</a>
+            <a href="https://sheettool.modudot.com/">엑셀·CSV 변환기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="modudot-cat-biz">
+            <span class="modudot-menu-title" id="modudot-cat-biz">💼 비즈니스</span>
+            <a href="https://qrtool.modudot.com/">QR 생성기</a>
+            <a href="https://seotool.modudot.com/">SEO·마케팅 도구</a>
+            <a href="https://networktool.modudot.com/">네트워크·보안 도구</a>
+          </div>
+        </div>
+      </details>
+      <a class="nav-link" href="./guide-pdf-size.html">가이드</a>
+      <a class="nav-link" href="https://modudot.com/about">소개</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-toggle" id="navMoreToggle" aria-expanded="false" aria-haspopup="true" aria-controls="navMoreMenu" aria-label="메뉴 더 보기"><span aria-hidden="true">≡</span></button>
+        <div class="nav-menu nav-menu-more" id="navMoreMenu" hidden>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-pages">
+            <span class="modudot-menu-title" id="nav-more-pages">주요 페이지</span>
+            <a href="./index.html">PDF 정리·합치기</a>
+            <a href="./organize.html">PDF 페이지 정리 (삭제·순서)</a>
+            <a href="./watermark.html">PDF 워터마크 넣기</a>
+            <a href="./page-number.html">PDF 페이지 번호 넣기</a>
+            <a href="./pack.html">관공서·은행 제출 서류 패키징</a>
+            <a href="./invoice.html">문서·견적서 PDF 생성</a>
+            <a href="./stamp.html">전자도장·직인 생성</a>
+            <a href="./scan-pdf.html">관공서·은행 제출용 스캔 PDF</a>
+            <a href="./checklist.html">대출·전세·증여·퇴사 서류 체크리스트</a>
+            <a href="./move-in-report.html">이사·전세 입주 하자 기록지 PDF</a>
+            <a href="./compress.html">PDF 압축</a>
+            <a href="./pdf-to-image.html">PDF → JPG·PNG 변환</a>
+            <a href="./protect.html">PDF 비밀번호 걸기·풀기</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-guides">
+            <span class="modudot-menu-title" id="nav-more-guides">가이드</span>
+            <a href="./guide-pdf-size.html">PDF 용량 맞추기 가이드</a>
+            <a href="./guide-vat.html">부가세 별도·포함 계산법</a>
+          </div>
+          <div class="modudot-menu-group" role="group" aria-labelledby="nav-more-site">
+            <span class="modudot-menu-title" id="nav-more-site">모두닷</span>
+            <a href="https://modudot.com/about">소개</a>
+            <a href="./privacy.html">개인정보 처리방침</a>
+            <a href="./terms.html">이용약관</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <span class="eyebrow">모두닷 PDF 생성·편집기 · 스캔 PDF</span>
+    <div class="trust-badge" role="note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 100% 기기 내부 처리 — 사진이 서버로 전송되지 않습니다</div>
+    <h1>관공서·은행 제출용 서류 사진을<br class="br-wide"> 스캔 PDF 한 개로</h1>
+    <p class="lead">스마트폰으로 찍은 서류 사진 여러 장을 흑백 스캔풍·선명한 컬러로 보정하고, 2·5·10MB 제출 용량에 맞춰 하나의 A4 PDF로 합쳐 바로 내려받습니다.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap page-switch-wrap">
+    <nav class="page-switch" aria-label="PDF 도구 모드 전환">
+<a class="page-switch-tab" href="./index.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 4.5h3.2v1.3a1.5 1.5 0 1 0 3 0V4.5h2.8v3.2h-1.3a1.5 1.5 0 1 0 0 3h1.3v3.3h-3.2v-1.4a1.5 1.5 0 1 0-3 0v1.4H9.5a1.5 1.5 0 0 1-1.5-1.5v-2.9h1.4a1.5 1.5 0 1 0 0-3H8V6a1.5 1.5 0 0 1 1.5-1.5z"/></svg></span>
+        <span class="ps-text"><strong>PDF 정리·합치기</strong><small>합치기 · 나누기 · 회전 · 이미지→PDF</small></span>
+      </a>
+<a class="page-switch-tab" href="./organize.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="10" height="13" rx="2"/><path d="M17 7.5v9a2 2 0 0 1-2 2H8"/><path d="M7 8.5h4M7 11.5h4"/></svg></span>
+        <span class="ps-text"><strong>PDF 페이지 정리</strong><small>삭제 · 순서 재배열 · 썸네일</small></span>
+      </a>
+<a class="page-switch-tab" href="./watermark.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c3 4 5.5 6.4 5.5 9.7a5.5 5.5 0 0 1-11 0C6.5 9.9 9 7.5 12 3.5z"/><path d="M9.5 13.5h5"/></svg></span>
+        <span class="ps-text"><strong>PDF 워터마크</strong><small>한글 문구 · 투명도 · 회전 · 반복</small></span>
+      </a>
+<a class="page-switch-tab" href="./page-number.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M8.5 16h7"/><path d="M10.5 9.5h3M12 8v4"/></svg></span>
+        <span class="ps-text"><strong>PDF 페이지 번호</strong><small>하단 중앙·우측 · 시작 번호 · 형식</small></span>
+      </a>
+<a class="page-switch-tab" href="./pack.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 8.5 12 4l8.5 4.5v7L12 20l-8.5-4.5z"/><path d="M3.5 8.5 12 13l8.5-4.5M12 13v7"/></svg></span>
+        <span class="ps-text"><strong>제출 서류 원스톱 패키징</strong><small>PDF·사진 순서 정렬 · 용량 맞춤 · 파일명</small></span>
+      </a>
+<a class="page-switch-tab" href="./invoice.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3.5H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5z"/><path d="M14 3.5v5h5"/><path d="M8.5 12.8h7M8.5 16.3h4.5"/></svg></span>
+        <span class="ps-text"><strong>문서·견적서 PDF 생성</strong><small>견적서 · 거래명세서 · 일반 문서</small></span>
+      </a>
+<a class="page-switch-tab" href="./stamp.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.4"/></svg></span>
+        <span class="ps-text"><strong>전자도장·직인 생성</strong><small>원형 · 타원형 · 사각 직인 · 투명 PNG</small></span>
+      </a>
+<a class="page-switch-tab" href="./scan-pdf.html" aria-current="page">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h3l1.4-2h7.2l1.4 2h3v10.5H4z"/><circle cx="12" cy="13.5" r="3.2"/></svg></span>
+        <span class="ps-text"><strong>관공서·은행 제출용 스캔 PDF</strong><small>사진 여러 장 → A4 PDF · 용량 제한</small></span>
+      </a>
+<a class="page-switch-tab" href="./checklist.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="m8.2 12.2 2.6 2.6 5-5.2"/></svg></span>
+        <span class="ps-text"><strong>대출·전세·증여·퇴사 서류 체크리스트</strong><small>발급처 링크 · 진행 저장 · PDF 저장</small></span>
+      </a>
+<a class="page-switch-tab" href="./move-in-report.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11 12 4l8 7"/><path d="M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9"/><path d="M10 20v-5h4v5"/></svg></span>
+        <span class="ps-text"><strong>이사·전세 입주 하자 기록지 PDF</strong><small>하자 사진 · 설명 → A4 한글 PDF</small></span>
+      </a>
+<a class="page-switch-tab" href="./compress.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M7 8l3.6 3.6 2.6-2.6L18 14"/><path d="M18 10v4h-4"/></svg></span>
+        <span class="ps-text"><strong>PDF 압축</strong><small>용량 줄이기 · 화질 3단계</small></span>
+      </a>
+<a class="page-switch-tab" href="./pdf-to-image.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m4.5 17 4.5-4.5 3.5 3.5 2.5-2.5 4.5 4.5"/></svg></span>
+        <span class="ps-text"><strong>PDF → JPG·PNG 변환</strong><small>페이지별 이미지 · 개별/ZIP 다운로드</small></span>
+      </a>
+<a class="page-switch-tab" href="./protect.html">
+        <span class="ps-emoji" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 5 6v5.5c0 4.2 3 7.2 7 8.9 4-1.7 7-4.7 7-8.9V6z"/><rect x="9.5" y="11" width="5" height="4.2" rx="1"/><path d="M10.5 11V9.8a1.5 1.5 0 0 1 3 0V11"/></svg></span>
+        <span class="ps-text"><strong>PDF 비밀번호 걸기·풀기</strong><small>AES-256 잠금 · 비밀번호로 풀기</small></span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Google AdSense Slot: scan-pdf 상단 — 승인 전 빈 컨테이너(:empty 로 완전히 숨김) -->
+  <div class="wrap"><div class="ad-slot" data-ad-slot="scan-pdf-top" aria-hidden="true"></div></div>
+
+  <section class="section tool-section" id="tool" aria-labelledby="tool-title">
+    <div class="wrap">
+      <div class="sel-head">
+        <div>
+          <h2 id="tool-title">스캔 PDF 만들기</h2>
+          <p>서류 사진을 추가하고 보정 모드와 제출 용량을 고른 뒤 버튼을 누르면 A4 PDF로 바로 내려받습니다. 모든 과정은 이 브라우저 안에서만 실행됩니다.</p>
+        </div>
+        <span class="local-chip">서버 전송 없음 · 오프라인 처리</span>
+      </div>
+
+      <div class="invoice-workspace">
+        <div class="invoice-form-col">
+          <div id="scan-dropzone" class="dropzone" tabindex="0" role="button" aria-label="스캔할 서류 사진 추가 — 클릭하거나 파일을 끌어다 놓으세요">
+            <div class="dropzone-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h3l1.4-2h7.2l1.4 2h3v10.5H4z"/><circle cx="12" cy="13.5" r="3.2"/></svg></div>
+            <strong>스캔할 서류 사진을 여기로 끌어다 놓거나 클릭해서 선택하세요</strong>
+            <span>여러 장 한 번에 추가 · JPG · PNG · WebP · 장당 최대 50MB · 최대 50장</span>
+            <button type="button" class="btn primary" id="scan-pick">사진 선택</button>
+            <span class="dropzone-note">사진은 기기 밖으로 나가지 않습니다.</span>
+            <input type="file" id="scan-input" accept=".jpg,.jpeg,.jfif,.png,.webp,image/jpeg,image/png,image/webp" multiple hidden>
+          </div>
+          <div id="scan-alert" class="alert" role="alert" hidden></div>
+
+          <section class="panel form-panel results-panel" aria-labelledby="scan-list-title">
+            <div class="results-head">
+              <div>
+                <h2 id="scan-list-title">스캔할 사진 목록</h2>
+                <p id="scan-summary" class="summary-text" aria-live="polite">아직 추가된 사진이 없습니다.</p>
+              </div>
+              <div class="results-actions">
+                <button type="button" class="btn ghost" id="scan-clear" disabled>전체 삭제</button>
+              </div>
+            </div>
+            <div id="scan-empty" class="empty-state">
+              <div class="empty-icon" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5h3l1.4-2h7.2l1.4 2h3v10.5H4z"/><circle cx="12" cy="13.5" r="3.2"/></svg></div>
+              <strong>아직 추가한 사진이 없습니다</strong>
+              <p>위 영역에 서류 사진을 끌어다 놓거나 <strong>사진 선택</strong>을 눌러 주세요. 추가한 순서대로 A4 한 장에 사진 한 장씩 담기며, <strong>▲ 위로</strong> · <strong>▼ 아래로</strong> · 드래그로 순서를, <strong>↻ 90° 회전</strong>으로 방향을 바꿀 수 있습니다.</p>
+            </div>
+            <ol id="scan-list" class="file-list" aria-live="polite"></ol>
+          </section>
+        </div>
+
+        <div class="invoice-preview-col">
+          <section class="panel form-panel" aria-labelledby="scan-settings-title">
+            <h2 id="scan-settings-title">보정 모드 · 제출 용량</h2>
+
+            <div class="field-group">
+              <span class="field-label" id="scan-mode-label">스캔 보정</span>
+              <div class="choice-grid" role="radiogroup" aria-labelledby="scan-mode-label">
+                <label class="choice">
+                  <input type="radio" name="scan-mode" id="scan-mode-original" value="original" checked>
+                  <span class="choice-text"><strong>원본</strong><small>찍은 사진 그대로 (EXIF 방향만 바로잡음)</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="scan-mode" id="scan-mode-bw" value="bw">
+                  <span class="choice-text"><strong>흑백 스캔풍</strong><small>대비·밝기 보정 — 종이는 하얗게, 글자는 진하게</small></span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="scan-mode" id="scan-mode-color" value="color">
+                  <span class="choice-text"><strong>선명한 컬러</strong><small>색은 살리고 밝기·채도를 보정해 또렷하게</small></span>
+                </label>
+              </div>
+              <p class="field-hint" id="scan-mode-hint">촬영한 사진 그대로 담습니다. EXIF 방향 정보만 바로잡아 눕지 않게 합니다.</p>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label" id="scan-limit-label">제출 용량 제한</span>
+              <div class="vat-choices scan-limit-choices" role="radiogroup" aria-labelledby="scan-limit-label">
+                <label class="vat-option" for="scan-limit-none">
+                  <input type="radio" name="scan-limit" id="scan-limit-none" value="none" checked>
+                  <span><strong>제한 없음</strong><small>고화질 그대로</small></span>
+                </label>
+                <label class="vat-option" for="scan-limit-2">
+                  <input type="radio" name="scan-limit" id="scan-limit-2" value="2">
+                  <span><strong>2MB 이하</strong><small>관공서·은행 첨부</small></span>
+                </label>
+                <label class="vat-option" for="scan-limit-5">
+                  <input type="radio" name="scan-limit" id="scan-limit-5" value="5">
+                  <span><strong>5MB 이하</strong><small>여러 장 제출</small></span>
+                </label>
+                <label class="vat-option" for="scan-limit-10">
+                  <input type="radio" name="scan-limit" id="scan-limit-10" value="10">
+                  <span><strong>10MB 이하</strong><small>고화질 유지</small></span>
+                </label>
+              </div>
+              <p class="field-hint">제한을 넘으면 JPEG 품질과 해상도(2200 → 640px)를 자동으로 낮춰 맞추고, 결과에 실제 용량과 통과 여부를 표시합니다.</p>
+            </div>
+
+            <p class="field-hint">사진 1장이 A4 세로(210×297mm) 한 페이지에 비율 그대로 꽉 차게 들어갑니다. 결과는 하나의 PDF 파일로 즉시 내려받습니다.</p>
+
+            <button type="button" class="btn primary block" id="scan-run" disabled><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3.5H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5z"/><path d="M14 3.5v5h5"/><path d="M8.5 12.8h7M8.5 16.3h4.5"/></svg> 스캔 PDF 만들기</button>
+            <p id="scan-progress" class="progress" role="status" aria-live="polite" hidden></p>
+
+            <div id="scan-result" class="scan-result" role="status" aria-live="polite" hidden>
+              <strong id="scan-result-title"></strong>
+              <p id="scan-result-text"></p>
+            </div>
+
+            <p class="stamp-legal" role="note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 20h8M5 8h14"/><path d="M5 8l-2.5 5.5h5zM19 8l-2.5 5.5h5z"/></svg> 이 도구는 서류 사진을 A4 PDF로 묶어 주는 참고용 도구이므로, 실제 제출 전 해당 기관·은행의 파일 형식·용량 기준을 반드시 확인하세요.</p>
+            <p class="local-note"><svg class="ico" viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> 사진 보정과 PDF 저장은 이 브라우저 안에서만 실행됩니다. 사진은 어떤 서버로도 전송되지 않습니다.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google AdSense Slot: scan-pdf 하단 — 승인 전 빈 컨테이너(:empty 로 완전히 숨김) -->
+  <div class="wrap"><div class="ad-slot" data-ad-slot="scan-pdf-bottom" aria-hidden="true"></div></div>
+
+  <section class="section content-section" id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">사용 가이드</h2>
+        <p>서류 사진 한 장에서 제출용 스캔 PDF 한 개까지</p>
+      </div>
+      <p class="guide-intro">관공서·은행에 서류를 낼 때 휴대폰으로 찍은 사진 여러 장을 그대로 첨부하면 용량이 넘치거나, 옆으로 누운 사진이 섞이거나, 어두운 그림자 때문에 글씨가 잘 읽히지 않습니다. 이 도구는 <strong>사진 추가 → 순서·방향 정리 → 보정 모드 선택 → 제출 용량 제한 선택 → 스캔 PDF 만들기</strong> 다섯 단계로 하나의 A4 PDF를 만듭니다. 사진 읽기와 보정, PDF 생성은 모두 브라우저 안에서 이뤄지고 사진은 서버로 전송되지 않습니다.</p>
+
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">1</span>서류 사진 모으기 — EXIF 방향 자동 보정</h3>
+          <p>주민등록등본, 건강보험 자격득실확인서, 재직증명서처럼 여러 장을 찍었으면 한 번에 끌어다 놓거나 <strong>사진 선택</strong>으로 추가합니다. JPG · PNG · WebP를 지원하며 장당 50MB, 최대 50장까지 넣을 수 있습니다. 휴대폰 사진에 들어 있는 EXIF 방향 정보(Orientation)를 읽어 바로 세워 담으므로 세로로 찍은 서류가 눕지 않으며, 방향 정보를 보정한 사진에는 목록에 <strong>EXIF 방향 보정</strong> 배지가 붙습니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">2</span>순서 · 회전 정리 — 드래그와 90° 회전</h3>
+          <p>PDF 페이지 순서는 목록에 보이는 순서 그대로입니다. 항목을 끌어다 다른 위치에 떨어뜨리거나 <strong>▲ 위로</strong> · <strong>▼ 아래로</strong> 버튼으로 순서를 바꿉니다. 사진이 옆으로 누워 있으면 <strong>↻ 90° 회전</strong>을 눌러 시계 방향으로 90°씩 돌리고, 잘못 들어간 사진은 <strong>삭제</strong>로 뺍니다. 회전한 사진에는 <strong>회전 90°</strong> 배지가 표시되고 썸네일도 함께 돌아가서 방향을 바로 확인할 수 있습니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">3</span>보정 모드 — 원본 · 흑백 스캔풍 · 선명한 컬러</h3>
+          <p><strong>원본</strong>은 사진을 가공하지 않고 EXIF 방향만 바로잡아 담습니다. <strong>흑백 스캔풍</strong>은 사진의 밝기 분포에서 어두운 쪽 2%와 밝은 쪽 98% 지점을 기준으로 대비를 늘인 뒤, 밝은 종이 배경은 흰색에 가깝게 끌어올리고 글자는 진하게 눌러 복사·스캔한 문서처럼 만듭니다. 그림자가 지거나 누렇게 찍힌 서류가 가장 깔끔해집니다. <strong>선명한 컬러</strong>는 RGB 채널별 대비를 늘이고 채도를 16% 높여 붉은 도장·직인과 형광펜 표시가 또렷하게 보이도록 합니다.</p>
+        </article>
+
+        <article class="guide-card">
+          <h3><span class="step" aria-hidden="true">4</span>제출 용량 제한 — 2MB 이하 자동 맞춤</h3>
+          <p>관공서·은행 첨부 화면은 보통 2MB·5MB·10MB 제한이 있습니다. <strong>제출 용량 제한</strong>에서 <strong>제한 없음 · 2MB 이하 · 5MB 이하 · 10MB 이하</strong> 중 하나를 고르면, 먼저 2200px·품질 0.88로 변환해 PDF 용량을 재고, 넘으면 품질을 낮추고 해상도를 1800 → 1500 → 1200 → 1000 → 800 → 640px 순서로 줄여 가며 다시 시도합니다. 다 만들면 결과 상자에 <strong>1.74MB / 제한 2MB 통과</strong>처럼 실제 용량과 판정을 보여 주고, 가장 작은 설정으로도 넘으면 몇 MB 초과인지와 다음 방법을 안내합니다.</p>
+        </article>
+      </div>
+
+      <div class="callout">
+        <h3>알아 두세요 — A4 한 장에 사진 한 장, 원본은 그대로</h3>
+        <p>사진 한 장이 A4 세로 한 페이지에 비율을 유지한 채 가운데로 꽉 차게 들어갑니다. A4보다 세로로 긴 사진은 위아래에 여백이 생기고, 가로 사진은 위아래에 흰 여백이 생깁니다. 원본 사진 파일은 전혀 바뀌지 않으며 결과는 <code>modudot-scan-날짜-시각.pdf</code>라는 새 파일로 저장됩니다. 스캔 보정은 사진의 조명과 그림자에 따라 결과가 달라지므로, 제출 전에 내려받은 PDF의 글자가 잘 읽히는지 한 번 확인해 주세요.</p>
+      </div>
+
+      <div class="callout">
+        <h3>더 읽어 보기 — 서류 준비와 함께 쓰기</h3>
+        <p>제출 화면의 2MB·5MB·10MB 제한에 어떤 설정을 골라야 할지는 <a href="./guide-pdf-size.html">관공서·은행 제출용 PDF 용량 맞추기 가이드</a>에 정리했습니다. 무엇을 준비해야 할지 모르겠다면 <a href="./checklist.html">대출·전세·증여·퇴사 서류 체크리스트</a>에서 카테고리별 필요 서류와 발급처 공식 링크를 확인하세요. 이사·전세 입주 때 찍은 하자 사진은 <a href="./move-in-report.html">이사·전세 입주 하자 기록지 PDF</a>로 정리할 수 있고, PDF 순서 바꾸기·나누기는 <a href="./index.html">PDF 정리·합치기</a>에서 합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p>사진 전송 여부, 흑백 보정, 용량 제한, 회전에 대해 많이 묻는 것들</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>스캔할 서류 사진이 서버로 전송되나요?</summary>
+          <div class="faq-a"><p>아니요. 사진 읽기·EXIF 방향 보정·흑백 스캔풍 보정·용량 줄이기·PDF 합치기의 모든 과정이 이용자의 브라우저 안에서만 실행됩니다. PDF 라이브러리(pdf-lib)도 이 사이트 저장소에 함께 들어 있어 외부 서버로 사진이나 문서를 보내지 않습니다. 페이지에 표시되는 광고(Google AdSense)만 별도의 외부 스크립트를 사용합니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>흑백 스캔풍 보정은 어떻게 동작하나요?</summary>
+          <div class="faq-a"><p>사진의 밝기 분포에서 가장 어두운 쪽 2%와 가장 밝은 쪽 98% 지점을 기준으로 대비를 늘이고, 밝은 종이 배경은 더 하얗게, 글자는 더 진하게 만듭니다. 그림자나 누레진 종이 때문에 회색으로 보이던 배경이 하얗게 정리되어 복사기로 스캔한 문서처럼 보입니다. 색이 중요한 도장·직인·신분증은 '선명한 컬러'를, 가공하지 않은 사진 그대로가 필요하면 '원본'을 고르세요.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>제출 용량 제한(2MB 이하)은 어떻게 맞추나요?</summary>
+          <div class="faq-a"><p>제한을 고르면 먼저 2200px·품질 0.88로 사진을 변환해 PDF 용량이 제한 이하인지 확인하고, 넘으면 품질을 낮추고 해상도를 1800px, 1500px, 1200px, 1000px, 800px, 640px 순서로 줄여 가며 다시 시도합니다. 제한 안에 들어오면 결과 상자에 '1.74MB / 제한 2MB 통과'처럼 실제 용량과 판정을 표시하고, 가장 작은 설정으로도 넘으면 초과 사유와 현재 용량을 알려 드립니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>사진이 옆으로 누워 있을 때는 어떻게 하나요?</summary>
+          <div class="faq-a"><p>휴대폰 사진에 들어 있는 EXIF 방향 정보는 자동으로 읽어 바로 세우고, 목록에 'EXIF 방향 보정' 배지로 표시합니다. EXIF 정보가 없거나 방향이 잘못 저장된 사진은 목록의 '↻ 90° 회전' 버튼으로 원하는 방향이 될 때까지 돌린 뒤 PDF로 만들면 됩니다. 회전은 목록의 썸네일에도 바로 반영됩니다.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary>스캔 PDF가 2MB·5MB·10MB 제한을 넘으면 어떻게 되나요?</summary>
+          <div class="faq-a"><p>‘제출 용량 제한’에서 2MB·5MB·10MB 이하를 고르면 먼저 2200px·품질 0.88로 변환해 용량을 재고, 넘으면 품질을 낮추고 해상도를 1800 → 1500 → 1200 → 1000 → 800 → 640px 순서로 줄여 가며 다시 시도합니다. 다 만들면 ‘1.74MB / 제한 2MB 통과’처럼 실제 용량과 판정을 보여 주고, 가장 작은 설정으로도 넘으면 몇 MB 초과인지와 다음 방법을 안내합니다.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section content-section" id="related" aria-labelledby="related-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="related-title">함께 쓰면 좋은 도구</h2>
+        <p>스캔 PDF와 함께 용량 맞추기, 서류 체크리스트, 입주 하자 기록까지 이어서 처리하세요.</p>
+      </div>
+      <div class="related-grid">
+        <a class="related-card" href="./guide-pdf-size.html">
+          <strong>관공서·은행 제출용 PDF 용량 맞추기 가이드</strong>
+          <span class="rc-desc">2MB·5MB·10MB 제한별 추천 설정과 압축 기준표를 정리했습니다.</span>
+          <span class="rc-go">용량 맞추기 가이드 보기 →</span>
+        </a>
+        <a class="related-card" href="./compress.html">
+          <strong>PDF 압축 — 용량 줄이기</strong>
+          <span class="rc-desc">이미 만든 PDF가 제한을 넘으면 화질 3단계로 다시 압축합니다.</span>
+          <span class="rc-go">PDF 압축하기 →</span>
+        </a>
+        <a class="related-card" href="./checklist.html">
+          <strong>대출·전세·증여·퇴사 서류 체크리스트</strong>
+          <span class="rc-desc">제출할 서류를 발급처 공식 링크와 체크박스로 정리합니다.</span>
+          <span class="rc-go">체크리스트 열기 →</span>
+        </a>
+        <a class="related-card" href="./move-in-report.html">
+          <strong>이사·전세 입주 하자 기록지 PDF</strong>
+          <span class="rc-desc">입주 하자를 사진과 함께 기록해 집주인·중개사에게 보낼 A4 PDF.</span>
+          <span class="rc-go">하자 기록지 만들기 →</span>
+        </a>
+        <a class="related-card" href="https://doccheck.modudot.com/jeonse-contract.html">
+          <strong>전세·월세 계약서 특약·필수 조항 점검</strong>
+          <span class="rc-desc">계약서 본문과 특약을 붙여넣어 빠진 조항과 위험 문구를 찾아 줍니다.</span>
+          <span class="rc-go">계약서 점검하기 →</span>
+        </a>
+        <a class="related-card" href="https://doccheck.modudot.com/guide-registry-risk.html">
+          <strong>등기부등본 위험 신호 빠른 판독</strong>
+          <span class="rc-desc">압류·가압류·가등기·신탁과 근저당 채권최고액 120~130% 계산법을 정리했습니다.</span>
+          <span class="rc-go">위험 신호 읽기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">m</span>
+      <div><strong>모두닷</strong><small>생활에 필요한 작은 도구들</small></div>
+    </div>
+    <nav class="footer-links" aria-label="정책 및 안내">
+      <a href="https://modudot.com/">모두닷 홈</a>
+      <a href="./about.html">사이트 소개</a>
+      <a href="./privacy.html">개인정보 처리방침</a>
+      <a href="./terms.html">이용약관</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>기준일 2026-12-28 · © 2027 모두닷. 모든 도구는 무료로 제공됩니다. · 문의 contact@modudot.com</span>
+    <span>모든 사진 보정과 PDF 처리는 이용자의 브라우저 안에서만 이뤄집니다.</span>
+  </div>
+</footer>
+
+<script src="./vendor/pdf-lib.min.js?v=24" defer></script>
+<script src="./scan-core.js?v=24" defer></script>
+<script src="./scan-pdf.js?v=24" defer></script>
+<script src="./pwa.js?v=24" defer></script>
+</body>
+</html>
